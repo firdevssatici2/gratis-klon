@@ -4,11 +4,21 @@ import type { Product } from '~/types'
 const { product, eager = false } = defineProps<{ product: Product, eager?: boolean }>()
 
 const link = computed(() => `/urun/${product.slug}`)
+const ui = useUiStore()
+const { active: isFavorite, toggle: toggleFavorite } = useFavoriteToggle(() => product.id)
 const swatches = computed(() => product.variants.slice(0, 3))
 </script>
 
 <template>
   <article class="card">
+    <div class="tools">
+      <button type="button" :aria-pressed="isFavorite" :aria-label="`${product.name}: favorilere ekle`" @click="toggleFavorite">
+        <BaseIcon name="heart" :size="20" :filled="isFavorite" />
+      </button>
+      <button type="button" class="preview" :aria-label="`${product.name}: hızlı önizleme`" @click="ui.previewProduct = product">
+        <BaseIcon name="eye" :size="20" />
+      </button>
+    </div>
     <NuxtLink :to="link" class="body">
       <BaseImage :src="product.images[0] ?? ''" :alt="product.name" :eager="eager" />
       <div class="swatches">
@@ -25,7 +35,42 @@ const swatches = computed(() => product.variants.slice(0, 3))
 </template>
 
 <style scoped>
+.tools {
+  position: absolute;
+  z-index: 1;
+  top: 8px;
+  right: 8px;
+  display: grid;
+  gap: 4px;
+}
+
+.tools button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgb(255 255 255 / 85%);
+  color: var(--color-primary);
+  cursor: pointer;
+}
+
+/* Fareyle kullanılan cihazlarda önizleme, kartın üzerine gelince görünür. */
+@media (hover: hover) {
+  .preview {
+    opacity: 0;
+  }
+
+  .card:hover .preview,
+  .preview:focus-visible {
+    opacity: 1;
+  }
+}
+
 .card {
+  position: relative;
   display: flex;
   flex-direction: column;
   height: 100%;
