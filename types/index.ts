@@ -26,6 +26,8 @@ export interface Category {
   slug: string
   name: string
   parentId: Id | null
+  /** Kategoriden örnek bir ürün görseli */
+  image?: string
 }
 
 export interface Brand {
@@ -85,6 +87,14 @@ export interface SearchSuggestions {
   brands: Brand[]
 }
 
+/** Liste sayfalarında adres çubuğunda tutulan seçimler. Fiyatlar TL cinsindendir. */
+export interface ListingFilters {
+  categories: string[]
+  brands: string[]
+  minPrice: string
+  maxPrice: string
+}
+
 export type ProductSort = 'recommended' | 'price-asc' | 'price-desc' | 'rating'
 
 export interface ProductQuery {
@@ -106,6 +116,7 @@ export interface Campaign {
   /** Kampanyaya giren ürünleri belirleyen süzgeç */
   category?: string
   brand?: string
+  image?: string
   tone: BannerTone
 }
 
@@ -131,6 +142,17 @@ export interface CartItem {
   productId: Id
   variantId: Id | null
   quantity: number
+}
+
+/** Sepet satırı, ürünün eklendiği andaki bilgisini de taşır. */
+export interface CartLine extends CartItem {
+  slug: string
+  name: string
+  variantName: string
+  image: string
+  price: number
+  memberPrice: number | null
+  stock: number
 }
 
 export interface Address {

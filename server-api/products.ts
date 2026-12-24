@@ -99,7 +99,8 @@ export function getFacets(query: ProductQuery): ProductFacets {
   const items = filterProducts(query)
   const itemPrices = items.map(item => item.price)
   return {
-    categories: count(items, categories, 'categoryId'),
+    // Ana kategori seçeneği alt kategorileri de kapsadığı için sayısı yanıltıcı olur.
+    categories: count(items, categories.filter(item => item.parentId !== null), 'categoryId'),
     brands: count(items, brands, 'brandId'),
     minPrice: itemPrices.length ? Math.min(...itemPrices) : 0,
     maxPrice: itemPrices.length ? Math.max(...itemPrices) : 0,
