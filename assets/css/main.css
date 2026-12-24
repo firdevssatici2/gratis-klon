@@ -1,0 +1,54 @@
+:root {
+  --color-primary: #851f8f;
+  --color-primary-light: #a242a4;
+  --color-primary-dark: #490e6f;
+  --color-primary-soft: #f2e4f1;
+  --color-surface: #ffffff;
+  --color-surface-muted: #fcf8fb;
+  --color-border: #e5e5e5;
+  --color-accent: #ffe600;
+  --color-text: #490e6f;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --container: 1200px;
+  --gutter: 16px;
+}
+
+/* Kırılımlar: mobil < 768px, tablet 768-1023px, masaüstü >= 1024px */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font-family: 'Figtree Variable', system-ui, sans-serif;
+  line-height: 1.5;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary-light);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container) + 2 * var(--gutter));
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
