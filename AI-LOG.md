@@ -14,8 +14,8 @@ Araç: Claude Code (Claude Opus 5.6)
 
 ## 3. Örnek katalog verisi (24.12.2026)
 - **İstem:** Kaydedilen kategori sayfalarından ürün görsellerini ve örnek ürünleri çıkar.
-- **Çıktı:** `scripts/import-catalog.ts`; 275 ürün, 11 dolu kategori, 52 marka.
-- **Değerlendirme / düzeltme:** İlk betik çok yavaştı ve 7 klasörde hiç görsel bulamadı. Chrome kaydı bitmeden sayfa değiştirildiği için klasörler ile içerik karışmıştı; betik artık sayfanın gerçek adresine bakıyor. Öğrenci incelemesi: _doldurulacak_
+- **Çıktı:** `scripts/import-catalog.ts`; önce 275, son halinde 1.563 ürün, 14 kategori, 237 marka.
+- **Değerlendirme / düzeltme:** İlk betik çok yavaştı ve 7 klasörde hiç görsel bulamadı. Chrome kaydı bitmeden sayfa değiştirildiği için klasörler ile içerik karışmıştı; betik artık sayfanın gerçek adresine bakıyor. Öğrenci ürün sayısının beklediğinden az olduğunu fark etti; ajanın koyduğu kategori başına 30 ürün sınırı yükseltildi. Öğrenci incelemesi: _doldurulacak_
 
 ## 4. Ürün API'si ve temel bileşenler (24.12.2026)
 - **İstem:** 2. aşamayı yap: bileşenler, Express uçları, örnek ürünler.

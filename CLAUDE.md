@@ -8,7 +8,7 @@ Firdevs'in Web Programlama dönem projesi: Gratis e-ticaret sitesinin ön yüz k
 ## Durum
 - Başlangıç: 2026-12-23
 - Teslim: 2026-12-25 Cuma
-- Şu an: 2. aşama bitti (275 ürün, 15 API ucu, temel bileşenler). Cilt Bakım, Anne & Bebek ve Süpermarket sayfaları yeniden kaydedilecek (kayıt bitmeden sayfa değişmiş).
+- Şu an: 2. aşama bitti (1.563 ürün, 14 dolu kategori, 237 marka, 15 API ucu, temel bileşenler).
 - Sıradaki adım: 3. aşama (ana sayfa, kategori, arama, ürün, marka, kampanya sayfaları)
 
 ## Ödev bilgileri

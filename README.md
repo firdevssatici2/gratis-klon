@@ -35,4 +35,4 @@ Sayfalar ve render modları: [docs/sayfa-envanteri.md](docs/sayfa-envanteri.md)
 
 ## Bilinen eksikler
 Temel bileşenler ve katalog API'si hazır. Mağaza sayfaları, store'lar ve Firebase bağlantısı henüz yok; menüdeki
-bağlantıların çoğu bu yüzden 404 verir. Cilt Bakım, Anne & Bebek ve Süpermarket kategorilerinde ürün yok.
+bağlantıların çoğu bu yüzden 404 verir.

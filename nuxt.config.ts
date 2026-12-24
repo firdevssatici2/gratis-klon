@@ -1,7 +1,11 @@
 export default defineNuxtConfig({
   compatibilityDate: '2026-12-01',
   telemetry: false,
-  devtools: { enabled: true },
+  devtools: { enabled: false },
+
+  // Yayındaki sürüm değişikliğini izler; bu projede gerekmez ve geliştirme sırasında
+  // "#app-manifest" hatası yazdırır.
+  experimental: { appManifest: false },
   modules: ['@pinia/nuxt'],
   css: ['@fontsource-variable/figtree', '~/assets/css/main.css'],
 
