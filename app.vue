@@ -1,5 +1,17 @@
+<script setup lang="ts">
+const route = useRoute()
+const ui = useUiStore()
+watch(() => route.fullPath, () => ui.closeOverlays())
+</script>
+
 <template>
-  <NuxtLayout>
-    <NuxtPage />
-  </NuxtLayout>
+  <div>
+    <NuxtLoadingIndicator color="#ffe600" />
+    <NuxtLayout>
+      <NuxtPage />
+    </NuxtLayout>
+    <MiniCart />
+    <QuickPreview />
+    <ToastStack />
+  </div>
 </template>
