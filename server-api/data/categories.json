@@ -1,86 +1,410 @@
 [
   {
-    "id": "c01",
+    "id": "c501",
     "slug": "makyaj",
     "name": "Makyaj",
     "parentId": null
   },
   {
-    "id": "c02",
+    "id": "c5010101",
+    "slug": "ruj",
+    "name": "Ruj",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010104",
+    "slug": "dudak-kalemi",
+    "name": "Dudak Kalemi",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010105",
+    "slug": "dudak-parlaticisi",
+    "name": "Dudak Parlatıcısı",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010201",
+    "slug": "maskara",
+    "name": "Maskara",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010202",
+    "slug": "eyeliner",
+    "name": "Eyeliner",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010203",
+    "slug": "goz-kalemi",
+    "name": "Göz Kalemi",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010204",
+    "slug": "far",
+    "name": "Far",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010302",
+    "slug": "allik",
+    "name": "Allık",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010306",
+    "slug": "kapatici-concealer",
+    "name": "Kapatıcı (Concealer)",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010307",
+    "slug": "kontur",
+    "name": "Kontür",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010309",
+    "slug": "makyaj-bazi",
+    "name": "Makyaj Bazı",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010311",
+    "slug": "ruj-allik",
+    "name": "Ruj & Allık",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010401",
+    "slug": "oje",
+    "name": "Oje",
+    "parentId": "c501"
+  },
+  {
+    "id": "c502",
     "slug": "cilt-bakim",
     "name": "Cilt Bakım",
     "parentId": null
   },
   {
-    "id": "c03",
+    "id": "c503",
     "slug": "sac-bakim",
     "name": "Saç Bakım",
     "parentId": null
   },
   {
-    "id": "c04",
+    "id": "c5030201",
+    "slug": "durulanan-sac-kremleri",
+    "name": "Durulanan Saç Kremleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030301",
+    "slug": "durulanmayan-sac-bakim-kremleri",
+    "name": "Durulanmayan Saç Bakım Kremleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030303",
+    "slug": "sac-maskeleri",
+    "name": "Saç Maskeleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030304",
+    "slug": "sac-bakim-yaglari-serumlari",
+    "name": "Saç Bakım Yağları & Serumları",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030305",
+    "slug": "sac-tonik-kurleri",
+    "name": "Saç Tonik & Kürleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030401",
+    "slug": "sac-spreyleri",
+    "name": "Saç Spreyleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030402",
+    "slug": "sac-kopukleri",
+    "name": "Saç Köpükleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030501",
+    "slug": "sac-fircasi",
+    "name": "Saç Fırçası",
+    "parentId": "c503"
+  },
+  {
+    "id": "c504",
     "slug": "parfum-deodorant",
     "name": "Parfüm & Deodorant",
     "parentId": null
   },
   {
-    "id": "c05",
+    "id": "c5040101",
+    "slug": "kadin-parfum",
+    "name": "Kadın Parfüm",
+    "parentId": "c504"
+  },
+  {
+    "id": "c5040301",
+    "slug": "kadin-deodorant-sprey",
+    "name": "Kadın Deodorant Sprey",
+    "parentId": "c504"
+  },
+  {
+    "id": "c5040501",
+    "slug": "kadin-vucut-spreyi",
+    "name": "Kadın Vücut Spreyi",
+    "parentId": "c504"
+  },
+  {
+    "id": "c505",
     "slug": "erkek-bakim",
     "name": "Erkek Bakım",
     "parentId": null
   },
   {
-    "id": "c06",
+    "id": "c5050101",
+    "slug": "tiras-jel-kopuk-kremleri",
+    "name": "Tıraş Jel & Köpük & Kremleri",
+    "parentId": "c505"
+  },
+  {
+    "id": "c5050701",
+    "slug": "erkek-deodorant-sprey",
+    "name": "Erkek Deodorant Sprey",
+    "parentId": "c505"
+  },
+  {
+    "id": "c506",
     "slug": "kisisel-bakim",
     "name": "Kişisel Bakım",
     "parentId": null
   },
   {
-    "id": "c07",
+    "id": "c5060701",
+    "slug": "makyaj-fircalari",
+    "name": "Makyaj Fırçaları",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5060703",
+    "slug": "makyaj-sungerleri",
+    "name": "Makyaj Süngerleri",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5060704",
+    "slug": "kas-kirpik-bakim-aksesuarlari",
+    "name": "Kaş & Kirpik Bakım Aksesuarları",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5061101",
+    "slug": "kulak-temizleme-cubugu",
+    "name": "Kulak Temizleme Çubuğu",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5061102",
+    "slug": "disk-pamuk",
+    "name": "Disk Pamuk",
+    "parentId": "c506"
+  },
+  {
+    "id": "c507",
     "slug": "anne-bebek",
     "name": "Anne & Bebek",
     "parentId": null
   },
   {
-    "id": "c08",
+    "id": "c508",
     "slug": "ev-yasam",
     "name": "Ev & Yaşam",
     "parentId": null
   },
   {
-    "id": "c09",
+    "id": "c5080301",
+    "slug": "dekoratif-aksesuar",
+    "name": "Dekoratif Aksesuar",
+    "parentId": "c508"
+  },
+  {
+    "id": "c5080402",
+    "slug": "mutfak-gerecleri",
+    "name": "Mutfak Gereçleri",
+    "parentId": "c508"
+  },
+  {
+    "id": "c5080404",
+    "slug": "servis-sunum",
+    "name": "Servis & Sunum",
+    "parentId": "c508"
+  },
+  {
+    "id": "c5080801",
+    "slug": "oda-araba-kokulari",
+    "name": "Oda & Araba Kokuları",
+    "parentId": "c508"
+  },
+  {
+    "id": "c509",
     "slug": "moda-aksesuar",
     "name": "Moda & Aksesuar",
     "parentId": null
   },
   {
-    "id": "c10",
+    "id": "c5090604",
+    "slug": "gunes-gozlugu",
+    "name": "Güneş Gözlüğü",
+    "parentId": "c509"
+  },
+  {
+    "id": "c510",
     "slug": "supermarket",
     "name": "Süpermarket",
     "parentId": null
   },
   {
-    "id": "c11",
+    "id": "c511",
     "slug": "elektrikli-urunler",
     "name": "Elektrikli Ürünler",
     "parentId": null
   },
   {
-    "id": "c12",
+    "id": "c5110402",
+    "slug": "sac-sakal-makinesi",
+    "name": "Saç & Sakal Makinesi",
+    "parentId": "c511"
+  },
+  {
+    "id": "c5110403",
+    "slug": "epilasyon",
+    "name": "Epilasyon",
+    "parentId": "c511"
+  },
+  {
+    "id": "c514",
     "slug": "dus-banyo",
     "name": "Duş & Banyo",
     "parentId": null
   },
   {
-    "id": "c13",
+    "id": "c5140101",
+    "slug": "dus-jeli",
+    "name": "Duş Jeli",
+    "parentId": "c514"
+  },
+  {
+    "id": "c5140301",
+    "slug": "sivi-sabun",
+    "name": "Sıvı Sabun",
+    "parentId": "c514"
+  },
+  {
+    "id": "c5140302",
+    "slug": "kati-sabun",
+    "name": "Katı Sabun",
+    "parentId": "c514"
+  },
+  {
+    "id": "c515",
     "slug": "hijyen-bakim",
     "name": "Hijyen & Bakım",
     "parentId": null
   },
   {
-    "id": "c14",
+    "id": "c5150101",
+    "slug": "hijyenik-ped",
+    "name": "Hijyenik Ped",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150102",
+    "slug": "gunluk-ped",
+    "name": "Günlük Ped",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150201",
+    "slug": "agiz-gargarasi-bakim-suyu",
+    "name": "Ağız Gargarası & Bakım Suyu",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150202",
+    "slug": "dis-macunlari",
+    "name": "Diş Macunları",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150203",
+    "slug": "dis-fircalari",
+    "name": "Diş Fırçaları",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150206",
+    "slug": "dis-ipleri",
+    "name": "Diş İpleri",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150209",
+    "slug": "dis-fircasi-koruyucu-saklama-kabi",
+    "name": "Diş Fırçası Koruyucu & Saklama Kabı",
+    "parentId": "c515"
+  },
+  {
+    "id": "c516",
     "slug": "gunes-urunleri",
     "name": "Güneş Ürünleri",
     "parentId": null
+  },
+  {
+    "id": "c5160101",
+    "slug": "gunes-kremleri",
+    "name": "Güneş Kremleri",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160104",
+    "slug": "yuz-gunes-kremleri",
+    "name": "Yüz Güneş Kremleri",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160105",
+    "slug": "gunes-spreyleri",
+    "name": "Güneş Spreyleri",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160106",
+    "slug": "gunessiz-bronzlastiricilar",
+    "name": "Güneşsiz Bronzlaştırıcılar",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160107",
+    "slug": "gunes-sonrasi-bakim-urunleri",
+    "name": "Güneş Sonrası Bakım Ürünleri",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160108",
+    "slug": "bebek-cocuk-gunes-kremleri",
+    "name": "Bebek & Çocuk Güneş Kremleri",
+    "parentId": "c516"
   }
 ]

@@ -31,22 +31,322 @@
   },
   {
     "id": "b07",
-    "slug": "maybelline",
-    "name": "Maybelline"
+    "slug": "maybelline-new-york",
+    "name": "Maybelline New York"
   },
   {
     "id": "b08",
+    "slug": "loreal-paris",
+    "name": "Loreal Paris"
+  },
+  {
+    "id": "b09",
+    "slug": "flormar",
+    "name": "Flormar"
+  },
+  {
+    "id": "b10",
+    "slug": "golden-rose",
+    "name": "Golden Rose"
+  },
+  {
+    "id": "b11",
+    "slug": "pastel",
+    "name": "Pastel"
+  },
+  {
+    "id": "b12",
+    "slug": "emily",
+    "name": "Emily"
+  },
+  {
+    "id": "b13",
+    "slug": "note",
+    "name": "Note"
+  },
+  {
+    "id": "b14",
     "slug": "garnier",
     "name": "Garnier"
   },
   {
-    "id": "b09",
+    "id": "b15",
+    "slug": "nivea",
+    "name": "Nivea"
+  },
+  {
+    "id": "b16",
+    "slug": "dove",
+    "name": "Dove"
+  },
+  {
+    "id": "b17",
+    "slug": "rexona",
+    "name": "Rexona"
+  },
+  {
+    "id": "b18",
+    "slug": "axe",
+    "name": "Axe"
+  },
+  {
+    "id": "b19",
+    "slug": "old-spice",
+    "name": "Old Spice"
+  },
+  {
+    "id": "b20",
+    "slug": "arko",
+    "name": "Arko"
+  },
+  {
+    "id": "b21",
+    "slug": "gillette",
+    "name": "Gillette"
+  },
+  {
+    "id": "b22",
+    "slug": "blade",
+    "name": "Blade"
+  },
+  {
+    "id": "b23",
     "slug": "pantene",
     "name": "Pantene"
   },
   {
-    "id": "b10",
+    "id": "b24",
+    "slug": "morfose",
+    "name": "Morfose"
+  },
+  {
+    "id": "b25",
+    "slug": "duru",
+    "name": "Duru"
+  },
+  {
+    "id": "b26",
+    "slug": "palmolive",
+    "name": "Palmolive"
+  },
+  {
+    "id": "b27",
+    "slug": "dalan",
+    "name": "Dalan"
+  },
+  {
+    "id": "b28",
+    "slug": "eyup-sabri-tuncer",
+    "name": "Eyüp Sabri Tuncer"
+  },
+  {
+    "id": "b29",
+    "slug": "rebul",
+    "name": "Rebul"
+  },
+  {
+    "id": "b30",
+    "slug": "avon",
+    "name": "Avon"
+  },
+  {
+    "id": "b31",
+    "slug": "calvin-klein",
+    "name": "Calvin Klein"
+  },
+  {
+    "id": "b32",
+    "slug": "versace",
+    "name": "Versace"
+  },
+  {
+    "id": "b33",
+    "slug": "privacy",
+    "name": "Privacy"
+  },
+  {
+    "id": "b34",
+    "slug": "philips",
+    "name": "Philips"
+  },
+  {
+    "id": "b35",
+    "slug": "braun",
+    "name": "Braun"
+  },
+  {
+    "id": "b36",
+    "slug": "remington",
+    "name": "Remington"
+  },
+  {
+    "id": "b37",
+    "slug": "aprilla",
+    "name": "Aprilla"
+  },
+  {
+    "id": "b38",
+    "slug": "colgate",
+    "name": "Colgate"
+  },
+  {
+    "id": "b39",
+    "slug": "listerine",
+    "name": "Listerine"
+  },
+  {
+    "id": "b40",
+    "slug": "signal",
+    "name": "Signal"
+  },
+  {
+    "id": "b41",
     "slug": "oral-b",
     "name": "Oral-B"
+  },
+  {
+    "id": "b42",
+    "slug": "orkid",
+    "name": "Orkid"
+  },
+  {
+    "id": "b43",
+    "slug": "kotex",
+    "name": "Kotex"
+  },
+  {
+    "id": "b44",
+    "slug": "nascita",
+    "name": "Nascita"
+  },
+  {
+    "id": "b45",
+    "slug": "kiwi",
+    "name": "Kiwi"
+  },
+  {
+    "id": "b46",
+    "slug": "penti",
+    "name": "Penti"
+  },
+  {
+    "id": "b47",
+    "slug": "miss-kay",
+    "name": "Miss Kay"
+  },
+  {
+    "id": "b48",
+    "slug": "air-wick",
+    "name": "Air Wick"
+  },
+  {
+    "id": "b49",
+    "slug": "glade",
+    "name": "Glade"
+  },
+  {
+    "id": "b50",
+    "slug": "luna-cucina",
+    "name": "Luna Cucina"
+  },
+  {
+    "id": "b51",
+    "slug": "neutrogena",
+    "name": "Neutrogena"
+  },
+  {
+    "id": "b52",
+    "slug": "sebamed",
+    "name": "Sebamed"
+  },
+  {
+    "id": "b53",
+    "slug": "the-bath-factory",
+    "name": "The Bath Factory"
+  },
+  {
+    "id": "b54",
+    "slug": "siveno",
+    "name": "Siveno"
+  },
+  {
+    "id": "b55",
+    "slug": "belizia",
+    "name": "Belizia"
+  },
+  {
+    "id": "b56",
+    "slug": "balmy",
+    "name": "Balmy"
+  },
+  {
+    "id": "b57",
+    "slug": "sleepy",
+    "name": "Sleepy"
+  },
+  {
+    "id": "b58",
+    "slug": "selin",
+    "name": "Selin"
+  },
+  {
+    "id": "b59",
+    "slug": "hobby",
+    "name": "Hobby"
+  },
+  {
+    "id": "b60",
+    "slug": "hoito",
+    "name": "Hoito"
+  },
+  {
+    "id": "b61",
+    "slug": "nuxe",
+    "name": "Nuxe"
+  },
+  {
+    "id": "b62",
+    "slug": "bioderma",
+    "name": "Bioderma"
+  },
+  {
+    "id": "b63",
+    "slug": "uni-baby",
+    "name": "Uni Baby"
+  },
+  {
+    "id": "b64",
+    "slug": "prima",
+    "name": "Prima"
+  },
+  {
+    "id": "b65",
+    "slug": "molfix",
+    "name": "Molfix"
+  },
+  {
+    "id": "b66",
+    "slug": "johnson-s-baby",
+    "name": "Johnson's Baby"
+  },
+  {
+    "id": "b67",
+    "slug": "dalin",
+    "name": "Dalin"
+  },
+  {
+    "id": "b68",
+    "slug": "eti",
+    "name": "Eti"
+  },
+  {
+    "id": "b69",
+    "slug": "ulker",
+    "name": "Ülker"
+  },
+  {
+    "id": "b70",
+    "slug": "nestle",
+    "name": "Nestle"
   }
 ]

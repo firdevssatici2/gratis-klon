@@ -1,0 +1,26 @@
+[
+  {
+    "id": "a1",
+    "title": "Makyajda Yeni Yıl",
+    "subtitle": "Işıltını davetlere hazırla",
+    "href": "/kampanyalar/makyajda-yeni-yil",
+    "tone": "purple",
+    "image": "/images/products/10801912-ewAyL3bPBL-01.webp"
+  },
+  {
+    "id": "a2",
+    "title": "Parfüm Günleri",
+    "subtitle": "En güzel hediye, güzel bir koku",
+    "href": "/kampanyalar/parfum-gunleri",
+    "tone": "pink",
+    "image": "/images/products/10218431-7ALqzL8Ox3-01.webp"
+  },
+  {
+    "id": "a3",
+    "title": "Duş Keyfi",
+    "subtitle": "Kendine küçük bir mola ver",
+    "href": "/kampanyalar/dus-keyfi",
+    "tone": "yellow",
+    "image": "/images/products/10213039-vV1CxokYG6-01.webp"
+  }
+]

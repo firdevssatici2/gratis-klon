@@ -1,0 +1,8 @@
+[
+  { "id": "k1", "slug": "makyajda-yeni-yil", "title": "Makyajda Yeni Yıl", "description": "Yeni yıl davetleri için makyaj ürünlerini keşfet.", "category": "makyaj", "tone": "purple" },
+  { "id": "k2", "slug": "parfum-gunleri", "title": "Parfüm Günleri", "description": "Hediyelik parfümlerde Gratis Kart fiyatlarını yakala.", "category": "parfum-deodorant", "tone": "pink" },
+  { "id": "k3", "slug": "beaulis-haftasi", "title": "Beaulis Haftası", "description": "Beaulis ürünleri bu hafta bir arada.", "brand": "beaulis", "tone": "yellow" },
+  { "id": "k4", "slug": "gunes-korumasi", "title": "Güneş Koruması", "description": "Güneş bakım ürünleri dört mevsim yanında.", "category": "gunes-urunleri", "tone": "yellow" },
+  { "id": "k5", "slug": "dus-keyfi", "title": "Duş Keyfi", "description": "Duş ve banyo ürünleriyle kendine zaman ayır.", "category": "dus-banyo", "tone": "purple" },
+  { "id": "k6", "slug": "bee-beauty-secimi", "title": "Bee Beauty Seçimi", "description": "Günlük bakımın sevilen ürünleri.", "brand": "bee-beauty", "tone": "pink" }
+]
