@@ -52,6 +52,19 @@ watch(() => route.fullPath, () => {
   white-space: nowrap;
 }
 
+/* Dar masaüstünde uzun adlar iki satıra iner; 14 kategori yana taşmaz. */
+@media (max-width: 1199px) {
+  .list {
+    align-items: center;
+    gap: 6px;
+  }
+
+  .top {
+    text-align: center;
+    white-space: normal;
+  }
+}
+
 .top.active {
   border-color: var(--color-primary);
   color: var(--color-primary);

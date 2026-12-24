@@ -1,14 +1,11 @@
 <script setup lang="ts">
-import type { Category } from '~/types'
-
-const { data: categories } = await useCatalog<Category[]>('/categories')
+const catalog = useCatalogStore()
+await callOnce('categories', () => catalog.loadCategories())
 
 const columns = computed(() => [
   {
     title: 'Kategoriler',
-    links: (categories.value ?? [])
-      .filter(category => category.parentId === null)
-      .map(category => ({ label: category.name, to: `/kategori/${category.slug}` })),
+    links: catalog.topCategories.map(category => ({ label: category.name, to: `/kategori/${category.slug}` })),
   },
   {
     title: 'Keşfet',

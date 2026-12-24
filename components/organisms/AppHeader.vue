@@ -1,13 +1,17 @@
 <script setup lang="ts">
-import type { ApiResponse, Category, SearchSuggestions } from '~/types'
+import type { SearchSuggestions } from '~/types'
 
 const menuOpen = ref(false)
 const query = ref('')
 const debouncedQuery = useDebounce(query)
 
-const { data: categories } = await useCatalog<Category[]>('/categories')
+const catalog = useCatalogStore()
+const cart = useCartStore()
+const favorites = useFavoritesStore()
+const ui = useUiStore()
+await callOnce('categories', () => catalog.loadCategories())
 
-const { public: { apiBase } } = useRuntimeConfig()
+const fetchCatalog = useCatalogFetch()
 const suggestions = shallowRef<SearchSuggestions | null>(null)
 
 watch(debouncedQuery, async (value) => {
@@ -16,9 +20,9 @@ watch(debouncedQuery, async (value) => {
     return
   }
   // Öneriler yardımcı bilgidir; alınamazsa arama kutusu önerisiz çalışmaya devam eder.
-  const response = await $fetch<ApiResponse<SearchSuggestions>>('/search/suggestions', { baseURL: apiBase, query: { q: value } }).catch(() => null)
+  const response = await fetchCatalog<SearchSuggestions>('/search/suggestions', { q: value }).catch(() => null)
   // Geç gelen eski yanıt, yeni aramanın önerilerini ezmesin.
-  if (value === debouncedQuery.value) suggestions.value = response?.success ? response.data : null
+  if (value === debouncedQuery.value) suggestions.value = response
 })
 
 function search(text: string) {
@@ -52,14 +56,14 @@ function search(text: string) {
         </NuxtLink>
         <div class="icons">
           <IconLink to="/kampanyalar" icon="megaphone" label="Kampanyalar" class="campaigns" />
-          <IconLink to="/hesabim/favoriler" icon="heart" label="Favorilerim" />
-          <IconLink to="/sepet" icon="basket" label="Sepetim" />
+          <IconLink to="/hesabim/favoriler" icon="heart" label="Favorilerim" :count="favorites.count" />
+          <IconLink icon="basket" label="Sepetim" :count="cart.count" @click="ui.miniCartOpen = true" />
         </div>
       </div>
     </div>
 
-    <CategoryMenu :categories="categories ?? []" class="categories" />
-    <MobileMenu v-model:open="menuOpen" :categories="categories ?? []" />
+    <CategoryMenu :categories="catalog.categories" class="categories" />
+    <MobileMenu v-model:open="menuOpen" :categories="catalog.topCategories" />
   </header>
 </template>
 
