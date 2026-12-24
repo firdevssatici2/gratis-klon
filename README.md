@@ -28,9 +28,11 @@ npm run dev   # http://localhost:3000
 | `pages/` | Rotalar |
 | `server-api/` | Express uygulaması ve JSON verisi |
 | `types/` | Ortak tipler |
-| `scripts/` | Görsel ayıklama betiği (`docs/gorseller.md`) |
+| `composables/` | Ortak mantık (veri çekme, gecikmeli arama) |
+| `scripts/` | Örnek katalog betiği (`docs/gorseller.md`) |
 
 Sayfalar ve render modları: [docs/sayfa-envanteri.md](docs/sayfa-envanteri.md)
 
 ## Bilinen eksikler
-Yalnızca iskelet hazır; mağaza sayfaları, store'lar ve Firebase bağlantısı henüz yok.
+Temel bileşenler ve katalog API'si hazır. Mağaza sayfaları, store'lar ve Firebase bağlantısı henüz yok; menüdeki
+bağlantıların çoğu bu yüzden 404 verir. Cilt Bakım, Anne & Bebek ve Süpermarket kategorilerinde ürün yok.

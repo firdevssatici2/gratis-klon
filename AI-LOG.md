@@ -11,3 +11,13 @@ Araç: Claude Code (Claude Opus 5.6)
 - **İstem:** Hazırlıkları yap; görselleri tek tek indirmemek için betik yaz.
 - **Çıktı:** Nuxt ayarları, dört layout, tipler, Express başlangıcı, sayfa envanteri, görsel ayıklama betiği.
 - **Değerlendirme / düzeltme:** Belge siteye otomatik istek atmayı yasakladığı için betik yalnızca elle kaydedilen sayfaları işler. Öğrenci incelemesi: _doldurulacak_
+
+## 3. Örnek katalog verisi (24.12.2026)
+- **İstem:** Kaydedilen kategori sayfalarından ürün görsellerini ve örnek ürünleri çıkar.
+- **Çıktı:** `scripts/import-catalog.ts`; 275 ürün, 11 dolu kategori, 52 marka.
+- **Değerlendirme / düzeltme:** İlk betik çok yavaştı ve 7 klasörde hiç görsel bulamadı. Chrome kaydı bitmeden sayfa değiştirildiği için klasörler ile içerik karışmıştı; betik artık sayfanın gerçek adresine bakıyor. Öğrenci incelemesi: _doldurulacak_
+
+## 4. Ürün API'si ve temel bileşenler (24.12.2026)
+- **İstem:** 2. aşamayı yap: bileşenler, Express uçları, örnek ürünler.
+- **Çıktı:** 15 Express ucu, 16 atom, 14 molecule, 6 organism.
+- **Değerlendirme / düzeltme:** `vue` paket listesinde olmadığı için otomatik içe aktarılan işlevler sessizce `any` tipine düşüyordu; paket eklenerek düzeltildi. Öğrenci incelemesi: _doldurulacak_

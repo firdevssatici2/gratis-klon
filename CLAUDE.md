@@ -8,8 +8,8 @@ Firdevs'in Web Programlama dönem projesi: Gratis e-ticaret sitesinin ön yüz k
 ## Durum
 - Başlangıç: 2026-12-23
 - Teslim: 2026-12-25 Cuma
-- Şu an: 1. aşama (hazırlık) bitti; typecheck, build ve generate hatasız. Firdevs commit atacak, görsel sayfalarını kaydedecek, Firebase projesi açacak.
-- Sıradaki adım: 2. aşama (temel bileşenler, Express uçları, 100 örnek ürün)
+- Şu an: 2. aşama bitti (275 ürün, 15 API ucu, temel bileşenler). Cilt Bakım, Anne & Bebek ve Süpermarket sayfaları yeniden kaydedilecek (kayıt bitmeden sayfa değişmiş).
+- Sıradaki adım: 3. aşama (ana sayfa, kategori, arama, ürün, marka, kampanya sayfaları)
 
 ## Ödev bilgileri
 Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
@@ -32,6 +32,7 @@ Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
 - 2026-12-23: Hedef site Gratis; yerleşim, renk ve davranış olabildiğince birebir. Önceki "özgün mağaza" kararı Firdevs'in isteği ve belgenin 3. bölümüyle değişti.
 - 2026-12-23: Firdevs, hocanın belgedeki görsel/telif kısıtını sonradan kaldırdığını bildirdi; Gratis görselleri kullanılabilir.
 - 2026-12-23: Commit ve push'u Firdevs yapar; Claude yalnızca zamanını, dosyaları ve mesajı söyler.
+- 2026-12-24: GitHub deposu firdevssatici2/gratis-klon; bilgisayarda FirdevsSatici hesabı da kayıtlı, bu yüzden remote adresinde kullanıcı adı yazılı.
 
 ## Projeye özel kurallar
 - Gratis sitesine otomatik istek atılmaz, toplu indirme yapılmaz (belgedeki scraping yasağı sürüyor). Görselleri Firdevs elle ekler; eksik olanlarda yer tutucu kullanılır.
