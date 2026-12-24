@@ -44,7 +44,14 @@ export default defineNuxtConfig({
 
   // Sayfa eklendikçe genişler. Hedef dağılım: docs/sayfa-envanteri.md
   routeRules: {
+    // SSR: herkese açık, içeriği değişen ve arama motorlarında bulunması gereken sayfalar
     '/': { ssr: true },
+    '/kategori/**': { ssr: true },
+    '/urun/**': { ssr: true },
+    '/arama': { ssr: true },
+    '/markalar/**': { ssr: true },
+    '/kampanyalar/**': { ssr: true },
+    // CSR: kullanıcıya özel sayfalar
     '/sepet': { ssr: false },
     '/odeme/**': { ssr: false },
     '/hesabim/**': { ssr: false },
