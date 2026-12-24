@@ -21,9 +21,12 @@ const OUTPUT = 'public/images/products'
 const MIN_SIDE = 150
 /** Afiş ve şeritleri eler: ürün görselleri kareye yakındır. */
 const MAX_RATIO = 1.6
+/** Ürün olmayan görseller: açıklaması adres olanlar, katalog kapağı ve ETBİS rozeti. */
+const NOT_PRODUCT = /^https?:|Kataloğu$|^ETBİS$/
 
 function decodeHtml(value: string): string {
   return value
+    .replace(/&nbsp;|\u00a0/g, ' ')
     .replace(/&quot;/g, '"')
     .replace(/&#(?:39|x27);/g, '\'')
     .replace(/&lt;/g, '<')
@@ -63,7 +66,7 @@ async function importCategory(slug: string): Promise<ImportedImage[]> {
     for (const [tag] of html.matchAll(/<img\b(?:"[^"]*"|'[^']*'|[^'">])*>/gi)) {
       const alt = attribute(tag, 'alt')
       const path = localPath(folder, attribute(tag, 'src'))
-      if (!alt || !path || !existsSync(path)) continue
+      if (!alt || NOT_PRODUCT.test(alt) || !path || !existsSync(path)) continue
 
       const source = await readFile(path)
       const hash = createHash('sha1').update(source).digest('hex')
