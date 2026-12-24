@@ -5,14 +5,14 @@ Kaynak: gratis.com ana sayfasının menüleri ve ödev belgesinin 7. bölümü (
 
 | Sayfa | Dosya | Render | Layout | Durum |
 |---|---|---|---|---|
-| Ana sayfa | `index` | SSR | default | Taslak |
-| Kategori | `kategori/[slug]` | SSR | default | |
-| Arama | `arama` | SSR | default | |
-| Ürün detay | `urun/[slug]` | SSR | default | |
-| Markalar | `markalar/index` | SSR | default | |
-| Marka | `markalar/[slug]` | SSR | default | |
-| Kampanyalar | `kampanyalar/index` | SSR | default | |
-| Kampanya detay | `kampanyalar/[slug]` | SSR | default | |
+| Ana sayfa | `index` | SSR | default | Hazır |
+| Kategori | `kategori/[slug]` | SSR | default | Hazır |
+| Arama | `arama` | SSR | default | Hazır |
+| Ürün detay | `urun/[slug]` | SSR | default | Hazır |
+| Markalar | `markalar/index` | SSR | default | Hazır |
+| Marka | `markalar/[slug]` | SSR | default | Hazır |
+| Kampanyalar | `kampanyalar/index` | SSR | default | Hazır |
+| Kampanya detay | `kampanyalar/[slug]` | SSR | default | Hazır |
 | Sepet | `sepet` | CSR | default | |
 | Ödeme: adres, kargo, ödeme | `odeme/index` | CSR | checkout | |
 | Sipariş onayı | `odeme/onay/[id]` | CSR | checkout | |
@@ -45,6 +45,7 @@ Kaynak: gratis.com ana sayfasının menüleri ve ödev belgesinin 7. bölümü (
 
 ## Pencereler
 Mini sepet, mobil menü, mobil filtre paneli, adres ekle/düzenle, giriş modalı, hızlı önizleme, bildirim (toast).
+Hazır olanlar: mini sepet, mobil menü, mobil filtre, hızlı önizleme, bildirim.
 
 ## Kapsam dışı
 Kariyer, sosyal medya, uygulama mağazaları ve resmi kurum bağlantıları gratis.com dışına gider.

@@ -21,3 +21,13 @@ Araç: Claude Code (Claude Opus 5.6)
 - **İstem:** 2. aşamayı yap: bileşenler, Express uçları, örnek ürünler.
 - **Çıktı:** 15 Express ucu, 16 atom, 14 molecule, 6 organism.
 - **Değerlendirme / düzeltme:** `vue` paket listesinde olmadığı için otomatik içe aktarılan işlevler sessizce `any` tipine düşüyordu; paket eklenerek düzeltildi. Öğrenci incelemesi: _doldurulacak_
+
+## 5. Mağaza sayfaları (24.12.2026)
+- **İstem:** 3. aşamaya başla: ana sayfa, kategori, arama, marka ve kampanya sayfaları.
+- **Çıktı:** 7 sayfa; filtre, sıralama ve sayfa numarası adres çubuğunda tutuluyor, bu yüzden geri düğmesi ve bağlantı paylaşımı çalışıyor.
+- **Değerlendirme / düzeltme:** Filtredeki ana kategori seçeneğinin sayısı yanıltıcıydı (alt kategorileri saymıyordu); listeden çıkarıldı. Öğrenci incelemesi: _doldurulacak_
+
+## 6. Ürün detayı, mini sepet ve favoriler (24.12.2026)
+- **İstem:** Aynı aşamada ürün sayfasını ve alışveriş pencerelerini ekle.
+- **Çıktı:** Ürün detay sayfası, hızlı önizleme, mini sepet, bildirimler; catalog, cart, favorites ve ui store'ları.
+- **Değerlendirme / düzeltme:** Tarayıcı denemesinde iki hata çıktı. Kayıtlı sepet hidrasyon bitmeden okunduğu için konsol uyarı veriyordu; okuma `onNuxtReady` sonrasına alındı. Ürün sayfası telefonda 65 piksel taşıyordu; ızgara sütunu `minmax(0, 1fr)` yapıldı. Öğrenci incelemesi: _doldurulacak_

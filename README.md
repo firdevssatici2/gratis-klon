@@ -28,11 +28,13 @@ npm run dev   # http://localhost:3000
 | `pages/` | Rotalar |
 | `server-api/` | Express uygulaması ve JSON verisi |
 | `types/` | Ortak tipler |
-| `composables/` | Ortak mantık (veri çekme, gecikmeli arama) |
+| `composables/` | Ortak mantık (veri çekme, filtreler, sepete ekleme) |
+| `stores/` | Pinia: catalog, cart, favorites, ui |
+| `plugins/` | Sepet ve favorilerin tarayıcıda saklanması |
 | `scripts/` | Örnek katalog betiği (`docs/gorseller.md`) |
 
 Sayfalar ve render modları: [docs/sayfa-envanteri.md](docs/sayfa-envanteri.md)
 
 ## Bilinen eksikler
-Temel bileşenler ve katalog API'si hazır. Mağaza sayfaları, store'lar ve Firebase bağlantısı henüz yok; menüdeki
-bağlantıların çoğu bu yüzden 404 verir.
+Mağaza sayfaları hazır. Sepet sayfası, ödeme, üyelik, ürün yorumları, Firebase bağlantısı ve bilgi sayfaları henüz yok;
+bu sayfalara giden bağlantılar 404 verir.
