@@ -34,6 +34,10 @@ export default defineNuxtConfig({
     },
   },
 
+  // `nuxt generate` yalnızca burada ve routeRules'ta seçilen sayfaları üretir;
+  // bağlantıları izleyip yüzlerce SSR sayfasını statik dosyaya çevirmez.
+  nitro: { prerender: { crawlLinks: false, routes: ['/'] } },
+
   // Sayfa eklendikçe genişler. Hedef dağılım: docs/sayfa-envanteri.md
   routeRules: {
     '/': { ssr: true },
