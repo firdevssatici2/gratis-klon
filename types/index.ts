@@ -37,7 +37,7 @@ export interface Brand {
 export interface ProductVariant {
   id: Id
   name: string
-  colorHex?: string
+  image: string
   stock: number
 }
 
@@ -50,12 +50,39 @@ export interface Product {
   brandId: Id
   /** Kuruş cinsinden: 19990 = 199,90 TL */
   price: number
-  /** İndirimsiz fiyat, kuruş cinsinden */
-  listPrice: number
+  /** Gratis Kart (Gold & Platinum) fiyatı, kuruş cinsinden; yoksa null */
+  memberPrice: number | null
   images: string[]
   variants: ProductVariant[]
+  stock: number
   rating: number
   reviewCount: number
+}
+
+/** Ürün detayında kategori ve marka adları da gelir. */
+export interface ProductDetail extends Product {
+  category: Category
+  parentCategory: Category | null
+  brand: Brand
+}
+
+export interface FacetOption {
+  slug: string
+  name: string
+  count: number
+}
+
+export interface ProductFacets {
+  categories: FacetOption[]
+  brands: FacetOption[]
+  minPrice: number
+  maxPrice: number
+}
+
+export interface SearchSuggestions {
+  products: Pick<Product, 'id' | 'slug' | 'name' | 'images'>[]
+  categories: Category[]
+  brands: Brand[]
 }
 
 export type ProductSort = 'recommended' | 'price-asc' | 'price-desc' | 'rating'
@@ -76,15 +103,21 @@ export interface Campaign {
   slug: string
   title: string
   description: string
-  image: string
-  productIds: Id[]
+  /** Kampanyaya giren ürünleri belirleyen süzgeç */
+  category?: string
+  brand?: string
+  tone: BannerTone
 }
+
+export type BannerTone = 'purple' | 'pink' | 'yellow'
 
 export interface Banner {
   id: Id
   title: string
+  subtitle: string
   image: string
   href: string
+  tone: BannerTone
 }
 
 export interface User {
