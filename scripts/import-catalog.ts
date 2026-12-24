@@ -3,12 +3,13 @@
  * örnek katalog verisini üretir. İnternete istek atmaz.
  *
  * Girdi:  gorseller/<klasör>/*.html ve yanındaki *_files klasörü
- * Çıktı:  server-api/data/categories.json, products.json ve public/images/products/*.webp
+ * Çıktı:  server-api/data/categories.json, brands.json, products.json ve public/images/products/*.webp
  */
 import { existsSync } from 'node:fs'
 import { mkdir, readdir, readFile, unlink, writeFile } from 'node:fs/promises'
 import { join } from 'node:path'
 import sharp from 'sharp'
+import { MULTI_WORD_BRANDS } from './brand-names'
 import type { Brand, Category, Product, ProductVariant } from '../types'
 
 interface Card {
@@ -26,8 +27,8 @@ interface Card {
 const INPUT = 'gorseller'
 const DATA = 'server-api/data'
 const IMAGES = 'public/images/products'
-const PER_CATEGORY = 30
-const PER_BRAND = 6
+/** Depo gereksiz büyümesin diye kategori başına üst sınır. */
+const PER_CATEGORY = 150
 const MAX_VARIANTS = 6
 const PARALLEL = 4
 
@@ -125,13 +126,23 @@ for (const folder of await readdir(INPUT)) {
   }
 }
 
-const brands = JSON.parse(await readFile(join(DATA, 'brands.json'), 'utf8')) as Brand[]
-const findBrand = (name: string) => brands.find(brand => name.toLocaleLowerCase('tr').startsWith(`${brand.name.toLocaleLowerCase('tr')} `))
+const lower = (text: string) => text.toLocaleLowerCase('tr')
+// "Pastel" ile "Show by Pastel" gibi adlar karışmasın diye uzun adlar önce denenir.
+const multiWordBrands = [...MULTI_WORD_BRANDS].sort((a, b) => b.length - a.length)
+const brands = new Map<string, Brand>()
+
+function brandOf(productName: string): Brand {
+  const name = multiWordBrands.find(item => lower(productName).startsWith(`${lower(item)} `)) ?? productName.split(' ')[0]!
+  const slug = lower(name).replaceAll('ı', 'i').normalize('NFD').replace(/\p{M}/gu, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+  const brand = brands.get(slug) ?? { id: `b-${slug}`, slug, name }
+  brands.set(slug, brand)
+  return brand
+}
 
 // Renk seçenekleri olan kartları tek üründe toplar.
 const groups = new Map<string, Card[]>()
 for (const card of cards.values()) {
-  if (!files.has(card.image) || !findBrand(card.name)) continue
+  if (!files.has(card.image)) continue
   const key = `${card.topSlug}|${splitShade(card.name)?.[0] ?? card.name}`
   groups.set(key, [...(groups.get(key) ?? []), card])
 }
@@ -140,16 +151,12 @@ const allCategories = [...categories.values()]
 const products: Product[] = []
 const images = new Set<string>()
 const perCategory = new Map<string, number>()
-const perBrand = new Map<string, number>()
 
 for (const [key, group] of groups) {
   const first = group[0]!
-  const brand = findBrand(first.name)!
   const top = allCategories.find(item => item.slug === first.topSlug && !item.parentId)
-  const brandKey = `${first.topSlug}|${brand.id}`
-  if (!top || (perCategory.get(top.id) ?? 0) >= PER_CATEGORY || (perBrand.get(brandKey) ?? 0) >= PER_BRAND) continue
+  if (!top || (perCategory.get(top.id) ?? 0) >= PER_CATEGORY) continue
   perCategory.set(top.id, (perCategory.get(top.id) ?? 0) + 1)
-  perBrand.set(brandKey, (perBrand.get(brandKey) ?? 0) + 1)
 
   const imageUrl = (card: Card) => {
     images.add(card.image)
@@ -167,7 +174,7 @@ for (const [key, group] of groups) {
     name,
     description: `${name}, ${category.name} kategorisinde yer alan örnek bir üründür. Bu açıklama öğrenci projesi için yazılmıştır; gerçek ürün bilgisi içermez.`,
     categoryId: category.id,
-    brandId: brand.id,
+    brandId: brandOf(first.name).id,
     price: first.price,
     memberPrice: first.memberPrice,
     images: variants.length ? variants.map(item => item.image) : [imageUrl(first)],
@@ -190,7 +197,7 @@ await Promise.all(Array.from({ length: PARALLEL }, async () => {
   for (let image = queue.pop(); image; image = queue.pop()) {
     await sharp(await readFile(files.get(image)!))
       .resize({ width: 640, height: 640, fit: 'inside', withoutEnlargement: true })
-      .webp({ quality: 80 })
+      .webp({ quality: 75 })
       .toFile(join(IMAGES, image.replace(/_1024x1024\.jpg$/, '.webp')))
   }
 }))
@@ -199,9 +206,10 @@ const used = new Set(products.map(product => product.categoryId))
 const keptCategories = allCategories.filter(item => !item.parentId || used.has(item.id)).sort((a, b) => a.id.localeCompare(b.id))
 const save = (file: string, data: unknown) => writeFile(join(DATA, file), `${JSON.stringify(data, null, 2)}\n`)
 await save('categories.json', keptCategories)
+await save('brands.json', [...brands.values()].sort((a, b) => a.name.localeCompare(b.name, 'tr')))
 await save('products.json', products)
 
 for (const top of keptCategories.filter(item => !item.parentId)) {
   console.log(`${top.slug}: ${perCategory.get(top.id) ?? 0} ürün`)
 }
-console.log(`Toplam: ${products.length} ürün, ${wanted.size} görsel, ${new Set(products.map(item => item.brandId)).size} marka`)
+console.log(`Toplam: ${products.length} ürün, ${wanted.size} görsel, ${brands.size} marka`)

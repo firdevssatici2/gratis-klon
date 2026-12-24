@@ -8,7 +8,8 @@
 4. `npm run catalog` çalıştır.
 
 Betik ürün adı, fiyat, alt kategori ve görselleri okur; renk seçeneklerini tek üründe toplar. Her kategoriden
-en çok 30 ürün, `server-api/data/brands.json` içindeki markalardan seçilir. Açıklama, stok ve puan örnek veridir.
+en çok 150 ürün alınır (`PER_CATEGORY`); görseli inmemiş ürünler atlanır. Birden çok kelimeli marka adları
+`scripts/brand-names.ts` içindedir. Açıklama, stok ve puan örnek veridir.
 
-Çıktılar (elle değiştirme, betik yeniden yazar): `server-api/data/products.json`, `server-api/data/categories.json`
+Çıktılar (elle değiştirme, betik yeniden yazar): `server-api/data/` içindeki `products.json`, `categories.json`, `brands.json`
 ve `public/images/products/`.

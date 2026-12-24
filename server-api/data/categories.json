@@ -12,6 +12,18 @@
     "parentId": "c501"
   },
   {
+    "id": "c5010102",
+    "slug": "likit-ruj",
+    "name": "Likit Ruj",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010103",
+    "slug": "kalem-ruj",
+    "name": "Kalem Ruj",
+    "parentId": "c501"
+  },
+  {
     "id": "c5010104",
     "slug": "dudak-kalemi",
     "name": "Dudak Kalemi",
@@ -54,6 +66,18 @@
     "parentId": "c501"
   },
   {
+    "id": "c5010303",
+    "slug": "bronzer",
+    "name": "Bronzer",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010304",
+    "slug": "fondoten",
+    "name": "Fondöten",
+    "parentId": "c501"
+  },
+  {
     "id": "c5010306",
     "slug": "kapatici-concealer",
     "name": "Kapatıcı (Concealer)",
@@ -66,9 +90,21 @@
     "parentId": "c501"
   },
   {
+    "id": "c5010308",
+    "slug": "pudra",
+    "name": "Pudra",
+    "parentId": "c501"
+  },
+  {
     "id": "c5010309",
     "slug": "makyaj-bazi",
     "name": "Makyaj Bazı",
+    "parentId": "c501"
+  },
+  {
+    "id": "c5010310",
+    "slug": "makyaj-sabitleyici",
+    "name": "Makyaj Sabitleyici",
     "parentId": "c501"
   },
   {
@@ -84,16 +120,178 @@
     "parentId": "c501"
   },
   {
+    "id": "c5010402",
+    "slug": "tirnak-bakim-urunleri",
+    "name": "Tırnak Bakım Ürünleri",
+    "parentId": "c501"
+  },
+  {
     "id": "c502",
     "slug": "cilt-bakim",
     "name": "Cilt Bakım",
     "parentId": null
   },
   {
+    "id": "c5020120",
+    "slug": "yuz-temizleme-jelleri",
+    "name": "Yüz Temizleme Jelleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020121",
+    "slug": "yuz-temizleme-kopukleri",
+    "name": "Yüz Temizleme Köpükleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020122",
+    "slug": "yuz-makyaj-temizleme-suyu",
+    "name": "Yüz & Makyaj Temizleme Suyu",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020125",
+    "slug": "yuz-peeling-urunleri",
+    "name": "Yüz Peeling Ürünleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020126",
+    "slug": "yuz-temizleme-bantlari",
+    "name": "Yüz Temizleme Bantları",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020127",
+    "slug": "makyaj-temizleme-mendili",
+    "name": "Makyaj Temizleme Mendili",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020128",
+    "slug": "tonikler",
+    "name": "Tonikler",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020129",
+    "slug": "gunluk-nemlendirici-kremler-spreyler",
+    "name": "Günlük Nemlendirici Kremler & Spreyler",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020131",
+    "slug": "goz-kremleri",
+    "name": "Göz Kremleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020133",
+    "slug": "yuz-serumlari-cilt-serumu-yaglari",
+    "name": "Yüz Serumları (Cilt Serumu & Yağları)",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020134",
+    "slug": "yuz-maskeleri",
+    "name": "Yüz Maskeleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020136",
+    "slug": "gul-suyu",
+    "name": "Gül Suyu",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020820",
+    "slug": "el-vucut-kremleri",
+    "name": "El & Vücut Kremleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020821",
+    "slug": "vucut-losyonlari",
+    "name": "Vücut Losyonları",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020822",
+    "slug": "vucut-yaglari",
+    "name": "Vücut Yağları",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020825",
+    "slug": "vazelin",
+    "name": "Vazelin",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020920",
+    "slug": "yuz-bakim-maskesi-paket",
+    "name": "Yüz Bakım Maskesi (Paket)",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020921",
+    "slug": "dudak-kremi",
+    "name": "Dudak Kremi",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020923",
+    "slug": "yuz-bakim-bandi",
+    "name": "Yüz Bakım Bandı",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5020926",
+    "slug": "el-maskesi",
+    "name": "El Maskesi",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5021020",
+    "slug": "kadin-tiras-bicaklari",
+    "name": "Kadın Tıraş Bıçakları",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5021021",
+    "slug": "kadin-tiras-bicak-yedekleri",
+    "name": "Kadın Tıraş Bıçak Yedekleri",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5021022",
+    "slug": "bant-agdalar",
+    "name": "Bant Ağdalar",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5021023",
+    "slug": "kartus-agdalar",
+    "name": "Kartuş Ağdalar",
+    "parentId": "c502"
+  },
+  {
+    "id": "c5021027",
+    "slug": "tuy-dokucu-sararticilar",
+    "name": "Tüy Dökücü & Sarartıcılar",
+    "parentId": "c502"
+  },
+  {
     "id": "c503",
     "slug": "sac-bakim",
     "name": "Saç Bakım",
     "parentId": null
+  },
+  {
+    "id": "c5030101",
+    "slug": "kadin-unisex-sampuan",
+    "name": "Kadın & Unisex Şampuan",
+    "parentId": "c503"
   },
   {
     "id": "c5030201",
@@ -105,6 +303,12 @@
     "id": "c5030301",
     "slug": "durulanmayan-sac-bakim-kremleri",
     "name": "Durulanmayan Saç Bakım Kremleri",
+    "parentId": "c503"
+  },
+  {
+    "id": "c5030302",
+    "slug": "sivi-sac-kremleri",
+    "name": "Sıvı Saç Kremleri",
     "parentId": "c503"
   },
   {
@@ -180,9 +384,27 @@
     "parentId": "c505"
   },
   {
+    "id": "c5050501",
+    "slug": "prezervatif-kondom",
+    "name": "Prezervatif & Kondom",
+    "parentId": "c505"
+  },
+  {
+    "id": "c5050502",
+    "slug": "kayganlastirici-jeller",
+    "name": "Kayganlaştırıcı & Jeller",
+    "parentId": "c505"
+  },
+  {
     "id": "c5050701",
     "slug": "erkek-deodorant-sprey",
     "name": "Erkek Deodorant Sprey",
+    "parentId": "c505"
+  },
+  {
+    "id": "c5050901",
+    "slug": "erkek-sac-boyasi",
+    "name": "Erkek Saç Boyası",
     "parentId": "c505"
   },
   {
@@ -210,6 +432,30 @@
     "parentId": "c506"
   },
   {
+    "id": "c5060705",
+    "slug": "takma-kirpikler",
+    "name": "Takma Kirpikler",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5060802",
+    "slug": "tirnak-aksesuarlari",
+    "name": "Tırnak Aksesuarları",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5060901",
+    "slug": "yuz-temizleme-urunleri",
+    "name": "Yüz Temizleme Ürünleri",
+    "parentId": "c506"
+  },
+  {
+    "id": "c5060903",
+    "slug": "yuz-temizleme-cihazi",
+    "name": "Yüz Temizleme Cihazı",
+    "parentId": "c506"
+  },
+  {
     "id": "c5061101",
     "slug": "kulak-temizleme-cubugu",
     "name": "Kulak Temizleme Çubuğu",
@@ -222,10 +468,58 @@
     "parentId": "c506"
   },
   {
+    "id": "c5061103",
+    "slug": "hidrofil-pamuk",
+    "name": "Hidrofil Pamuk",
+    "parentId": "c506"
+  },
+  {
     "id": "c507",
     "slug": "anne-bebek",
     "name": "Anne & Bebek",
     "parentId": null
+  },
+  {
+    "id": "c5070201",
+    "slug": "bebek-cocuk-sampuanlari",
+    "name": "Bebek & Çocuk Şampuanları",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070202",
+    "slug": "bebek-sabunlari",
+    "name": "Bebek Sabunları",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070203",
+    "slug": "bebek-cocuk-banyo-aksesuarlari",
+    "name": "Bebek & Çocuk Banyo Aksesuarları",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070301",
+    "slug": "pisik-kremi-pudralar",
+    "name": "Pişik Kremi & Pudralar",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070302",
+    "slug": "bebek-kremleri-yaglar-losyonlar",
+    "name": "Bebek Kremleri & Yağlar & Losyonlar",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070303",
+    "slug": "bebek-kolonyasi",
+    "name": "Bebek Kolonyası",
+    "parentId": "c507"
+  },
+  {
+    "id": "c5070305",
+    "slug": "bebek-cocuk-sac-bakimi",
+    "name": "Bebek & Çocuk Saç Bakımı",
+    "parentId": "c507"
   },
   {
     "id": "c508",
@@ -237,6 +531,12 @@
     "id": "c5080301",
     "slug": "dekoratif-aksesuar",
     "name": "Dekoratif Aksesuar",
+    "parentId": "c508"
+  },
+  {
+    "id": "c5080303",
+    "slug": "mum",
+    "name": "Mum",
     "parentId": "c508"
   },
   {
@@ -264,6 +564,12 @@
     "parentId": null
   },
   {
+    "id": "c5090603",
+    "slug": "atki-bere-sapka-eldiven",
+    "name": "Atkı & Bere & Şapka & Eldiven",
+    "parentId": "c509"
+  },
+  {
     "id": "c5090604",
     "slug": "gunes-gozlugu",
     "name": "Güneş Gözlüğü",
@@ -274,6 +580,78 @@
     "slug": "supermarket",
     "name": "Süpermarket",
     "parentId": null
+  },
+  {
+    "id": "c5100101",
+    "slug": "genel-temizlik-urunleri",
+    "name": "Genel Temizlik Ürünleri",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100102",
+    "slug": "camasir-temizleyiciler",
+    "name": "Çamaşır Temizleyiciler",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100103",
+    "slug": "bulasik-temizleyiciler",
+    "name": "Bulaşık Temizleyiciler",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100104",
+    "slug": "mutfak-temizleyiciler",
+    "name": "Mutfak Temizleyiciler",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100105",
+    "slug": "banyo-tuvalet-temizleyiciler",
+    "name": "Banyo & Tuvalet Temizleyiciler",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100106",
+    "slug": "temizlik-gerecleri",
+    "name": "Temizlik Gereçleri",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100108",
+    "slug": "hasere-ilaclari",
+    "name": "Haşere İlaçları",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100301",
+    "slug": "islak-mendil",
+    "name": "Islak Mendil",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100302",
+    "slug": "kagit-havlu-mendil",
+    "name": "Kağıt Havlu & Mendil",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100401",
+    "slug": "atistirmalik",
+    "name": "Atıştırmalık",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100402",
+    "slug": "saglikli-atistirmalik",
+    "name": "Sağlıklı Atıştırmalık",
+    "parentId": "c510"
+  },
+  {
+    "id": "c5100403",
+    "slug": "icecekler",
+    "name": "İçecekler",
+    "parentId": "c510"
   },
   {
     "id": "c511",
@@ -303,6 +681,12 @@
     "id": "c5140101",
     "slug": "dus-jeli",
     "name": "Duş Jeli",
+    "parentId": "c514"
+  },
+  {
+    "id": "c5140201",
+    "slug": "banyo-aksesuarlari",
+    "name": "Banyo Aksesuarları",
     "parentId": "c514"
   },
   {
@@ -336,6 +720,18 @@
     "parentId": "c515"
   },
   {
+    "id": "c5150103",
+    "slug": "tampon",
+    "name": "Tampon",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150104",
+    "slug": "genital-bolge-temizlik-ve-bakim-urunleri",
+    "name": "Genital Bölge Temizlik ve Bakım Ürünleri",
+    "parentId": "c515"
+  },
+  {
     "id": "c5150201",
     "slug": "agiz-gargarasi-bakim-suyu",
     "name": "Ağız Gargarası & Bakım Suyu",
@@ -354,6 +750,18 @@
     "parentId": "c515"
   },
   {
+    "id": "c5150204",
+    "slug": "arayuz-fircasi",
+    "name": "Arayüz Fırçası",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150205",
+    "slug": "elektrikli-dis-fircasi-yedekleri",
+    "name": "Elektrikli Diş Fırçası & Yedekleri",
+    "parentId": "c515"
+  },
+  {
     "id": "c5150206",
     "slug": "dis-ipleri",
     "name": "Diş İpleri",
@@ -366,6 +774,30 @@
     "parentId": "c515"
   },
   {
+    "id": "c5150210",
+    "slug": "bebek-cocuk-dis-bakimi",
+    "name": "Bebek & Çocuk Diş Bakımı",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150211",
+    "slug": "seyahat-boy-urunler",
+    "name": "Seyahat Boy Ürünler",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150301",
+    "slug": "gida-takviyeleri-vitaminler",
+    "name": "Gıda Takviyeleri & Vitaminler",
+    "parentId": "c515"
+  },
+  {
+    "id": "c5150303",
+    "slug": "ilk-yardim-medikal-urunler",
+    "name": "İlk Yardım & Medikal Ürünler",
+    "parentId": "c515"
+  },
+  {
     "id": "c516",
     "slug": "gunes-urunleri",
     "name": "Güneş Ürünleri",
@@ -375,6 +807,12 @@
     "id": "c5160101",
     "slug": "gunes-kremleri",
     "name": "Güneş Kremleri",
+    "parentId": "c516"
+  },
+  {
+    "id": "c5160103",
+    "slug": "gunes-yaglari",
+    "name": "Güneş Yağları",
     "parentId": "c516"
   },
   {
