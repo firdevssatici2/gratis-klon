@@ -1,11 +1,23 @@
 <script setup lang="ts">
-import type { ApiResponse, Category } from '~/types'
+import type { Paginated, Product } from '~/types'
 
-const { public: { apiBase } } = useRuntimeConfig()
+// Afiş alanı ve diğer bölümler 3. aşamada eklenecek.
+const [makeup, perfume] = await Promise.all([
+  useCatalog<Paginated<Product>>('/products', { category: 'makyaj', pageSize: 10 }),
+  useCatalog<Paginated<Product>>('/products', { category: 'parfum-deodorant', pageSize: 5 }),
+])
 
-// 1. aşama: Nuxt -> Express bağlantısını doğrular. Asıl ana sayfa 3. aşamada gelecek.
-const { data, status, error } = await useFetch<ApiResponse<Category[]>>('/categories', { baseURL: apiBase })
-const categories = computed(() => data.value?.success ? data.value.data : [])
+const sections = computed(() => [
+  { title: 'Makyajda öne çıkanlar', to: '/kategori/makyaj', request: makeup },
+  { title: 'Parfüm ve deodorant', to: '/kategori/parfum-deodorant', request: perfume },
+].map(({ title, to, request }) => ({
+  title,
+  to,
+  products: request.data.value?.items ?? [],
+  loading: request.status.value === 'pending',
+  failed: Boolean(request.error.value),
+  retry: () => request.refresh(),
+})))
 
 useSeoMeta({
   title: 'Ana Sayfa',
@@ -16,34 +28,19 @@ useSeoMeta({
 </script>
 
 <template>
-  <section class="container home">
-    <h1>Kategoriler</h1>
-    <p v-if="status === 'pending'">Yükleniyor…</p>
-    <p v-else-if="error" role="alert">Kategoriler alınamadı. API çalışıyor mu? (npm run api)</p>
-    <p v-else-if="!categories.length">Henüz kategori yok.</p>
-    <ul v-else>
-      <li v-for="category in categories" :key="category.id">{{ category.name }}</li>
-    </ul>
-  </section>
+  <div class="container home">
+    <h1 class="visually-hidden">Gratis Klonu</h1>
+    <section v-for="section in sections" :key="section.to">
+      <SectionHeading :title="section.title" :to="section.to" />
+      <ProductGrid :products="section.products" :loading="section.loading" :failed="section.failed" @retry="section.retry" />
+    </section>
+  </div>
 </template>
 
 <style scoped>
 .home {
-  padding-block: 24px;
-}
-
-ul {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
-  gap: 12px;
-  padding: 0;
-  list-style: none;
-}
-
-li {
-  padding: 16px;
-  border-radius: var(--radius-md);
-  background: var(--color-primary-soft);
-  font-weight: 600;
+  gap: 40px;
+  padding-block: 24px;
 }
 </style>
