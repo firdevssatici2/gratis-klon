@@ -1,14 +1,16 @@
 <script setup lang="ts">
+import { NuxtLink } from '#components'
 import type { IconName } from '~/components/atoms/BaseIcon.vue'
 
-const { count = 0 } = defineProps<{ to: string, icon: IconName, label: string, count?: number }>()
+/** `to` verilmezse bağlantı yerine düğme olur (örneğin mini sepeti açmak için). */
+const { to = '', count = 0 } = defineProps<{ icon: IconName, label: string, to?: string, count?: number }>()
 </script>
 
 <template>
-  <NuxtLink :to="to" class="link" :aria-label="count ? `${label} (${count})` : label">
+  <component :is="to ? NuxtLink : 'button'" :to="to || undefined" :type="to ? undefined : 'button'" class="link" :aria-label="count ? `${label} (${count})` : label">
     <BaseIcon :name="icon" />
     <BaseBadge v-if="count" tone="accent" class="count">{{ count }}</BaseBadge>
-  </NuxtLink>
+  </component>
 </template>
 
 <style scoped>
@@ -18,6 +20,11 @@ const { count = 0 } = defineProps<{ to: string, icon: IconName, label: string, c
   place-items: center;
   width: 44px;
   height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  cursor: pointer;
 }
 
 .count {

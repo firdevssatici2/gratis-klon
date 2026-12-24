@@ -9,6 +9,8 @@ const PATHS = {
   close: 'M5 5l14 14M19 5 5 19',
   left: 'M15 5l-7 7 7 7',
   right: 'M9 5l7 7-7 7',
+  eye: 'M2 12s3.500-7 10-7 10 7 10 7-3.500 7-10 7S2 12 2 12ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z',
+  check: 'M4 12l5 5L20 6',
   filter: 'M3 6h18M6 12h12M10 18h4',
 } as const
 
@@ -16,11 +18,11 @@ export type IconName = keyof typeof PATHS
 </script>
 
 <script setup lang="ts">
-const { name, size = 24 } = defineProps<{ name: IconName, size?: number }>()
+const { name, size = 24, filled = false } = defineProps<{ name: IconName, size?: number, filled?: boolean }>()
 </script>
 
 <template>
-  <svg :width="size" :height="size" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <svg :width="size" :height="size" viewBox="0 0 24 24" :fill="filled ? 'currentColor' : 'none'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <path :d="PATHS[name]" />
   </svg>
 </template>
