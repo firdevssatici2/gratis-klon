@@ -16,3 +16,6 @@ export function sendError(res: Response, code: ApiError['code'], message: string
   const body: ApiResponse<never> = { success: false, error: { code, message } }
   res.status(STATUS[code]).json(body)
 }
+
+/** İstemcinin gönderdiği parametre hatalıysa fırlatılır; 400 yanıtına çevrilir. */
+export class BadRequestError extends Error {}
