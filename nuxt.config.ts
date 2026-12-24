@@ -1,0 +1,44 @@
+export default defineNuxtConfig({
+  compatibilityDate: '2026-12-01',
+  telemetry: false,
+  devtools: { enabled: true },
+  modules: ['@pinia/nuxt'],
+  css: ['@fontsource-variable/figtree', '~/assets/css/main.css'],
+
+  // Klasör adı bileşen adına eklenmez: components/atoms/BrandLogo.vue -> <BrandLogo>
+  components: [{ path: '~/components', pathPrefix: false }],
+
+  typescript: { strict: true },
+
+  app: {
+    head: {
+      htmlAttrs: { lang: 'tr' },
+      titleTemplate: '%s | Gratis (Öğrenci Projesi)',
+      meta: [
+        { name: 'viewport', content: 'width=device-width, initial-scale=1' },
+        { name: 'robots', content: 'noindex, nofollow' },
+      ],
+    },
+  },
+
+  runtimeConfig: {
+    public: {
+      // .env içindeki NUXT_PUBLIC_* değişkenleri bu değerlerin yerine geçer.
+      apiBase: 'http://localhost:3001/api',
+      firebase: {
+        apiKey: '',
+        authDomain: '',
+        projectId: '',
+        appId: '',
+      },
+    },
+  },
+
+  // Sayfa eklendikçe genişler. Hedef dağılım: docs/sayfa-envanteri.md
+  routeRules: {
+    '/': { ssr: true },
+    '/sepet': { ssr: false },
+    '/odeme/**': { ssr: false },
+    '/hesabim/**': { ssr: false },
+  },
+})

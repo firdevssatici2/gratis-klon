@@ -1,0 +1,15 @@
+node_modules
+.nuxt
+.output
+dist
+*.log
+.DS_Store
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+
+# Ödev belgesi ve ham görseller
+dokumanlar/
+gorseller/

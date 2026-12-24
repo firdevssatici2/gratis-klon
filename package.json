@@ -1,0 +1,35 @@
+{
+  "name": "gratis-klon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "api": "tsx watch server-api/index.ts",
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "typecheck": "nuxt typecheck",
+    "images": "tsx scripts/import-images.ts",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.0.0",
+    "@pinia/nuxt": "^0.11.3",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "firebase": "^13.5.1",
+    "nuxt": "^3.21.11",
+    "pinia": "^3.0.4"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^24.0.0",
+    "sharp": "^0.34.0",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vue-tsc": "^3.4.4"
+  }
+}
