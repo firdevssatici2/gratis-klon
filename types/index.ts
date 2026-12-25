@@ -99,6 +99,8 @@ export type ProductSort = 'recommended' | 'price-asc' | 'price-desc' | 'rating'
 
 export interface ProductQuery {
   q?: string
+  /** Virgülle ayrılmış ürün kimlikleri (favoriler için) */
+  ids?: string
   category?: string
   brand?: string
   minPrice?: number
@@ -165,10 +167,19 @@ export interface Address {
   line: string
 }
 
+/** Firestore'da `userId` alanı, kaydın kime ait olduğunu güvenlik kurallarına bildirir. */
+export interface OwnedAddress extends Address {
+  userId: Id
+}
+
+/** Belge kimliği `<productId>_<userId>`: bir kullanıcı bir ürüne tek yorum yazabilir. */
 export interface Review {
   id: Id
   productId: Id
+  productName: string
+  productSlug: string
   userId: Id
+  authorName: string
   rating: number
   comment: string
   createdAt: string
@@ -177,15 +188,25 @@ export interface Review {
 export type OrderStatus = 'preparing' | 'shipped' | 'delivered' | 'cancelled'
 
 export interface OrderItem extends CartItem {
+  slug: string
   name: string
+  variantName: string
+  image: string
   unitPrice: number
 }
 
+export type ShippingMethod = 'standard' | 'express'
+export type PaymentMethod = 'card' | 'cash'
+
+/** Kart bilgisi hiçbir zaman saklanmaz; yalnızca ödeme türü yazılır. */
 export interface Order {
   id: Id
   userId: Id
   items: OrderItem[]
   address: Address
+  shippingMethod: ShippingMethod
+  paymentMethod: PaymentMethod
+  subtotal: number
   shippingFee: number
   total: number
   status: OrderStatus

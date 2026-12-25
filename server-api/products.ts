@@ -42,6 +42,7 @@ export function parseQuery(req: Request): ProductQuery {
   }
   return {
     q: text(req, 'q'),
+    ids: text(req, 'ids'),
     category: text(req, 'category'),
     brand: text(req, 'brand'),
     minPrice: integer(req, 'minPrice', 0),
@@ -55,12 +56,14 @@ export function parseQuery(req: Request): ProductQuery {
 /** Kategori ve markada virgülle birden çok değer verilebilir: ?brand=lykd,beaulis */
 export function filterProducts(query: ProductQuery): Product[] {
   const words = normalize(query.q ?? '').split(/\s+/).filter(Boolean)
+  const ids = query.ids === undefined ? null : new Set(query.ids.split(','))
   const categorySlugs = query.category?.split(',')
   const brandSlugs = query.brand?.split(',')
   const categoryIds = categorySlugs && new Set(categories.filter(item => categorySlugs.includes(item.slug)).map(item => item.id))
   const brandIds = brandSlugs && new Set(brands.filter(item => brandSlugs.includes(item.slug)).map(item => item.id))
 
   return products.filter((product) => {
+    if (ids && !ids.has(product.id)) return false
     const parentId = categoryById.get(product.categoryId)?.parentId
     if (categoryIds && !categoryIds.has(product.categoryId) && !(parentId && categoryIds.has(parentId))) return false
     if (brandIds && !brandIds.has(product.brandId)) return false
