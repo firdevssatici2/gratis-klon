@@ -38,6 +38,8 @@ usePageSeo(() => product.value.name, () => product.value.description, () => prod
       <p>{{ product.description }}</p>
     </section>
 
+    <ProductReviews :key="product.id" :product="product" class="section" />
+
     <section class="section">
       <SectionHeading title="Benzer ürünler" :to="`/kategori/${product.category.slug}`" />
       <ProductGrid :products="(similar ?? []).slice(0, 10)" :loading="status === 'pending'" :failed="Boolean(error)" @retry="refresh()" />
