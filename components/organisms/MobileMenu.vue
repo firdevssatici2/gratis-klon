@@ -4,6 +4,7 @@ import type { Category } from '~/types'
 const open = defineModel<boolean>('open', { required: true })
 defineProps<{ categories: Category[] }>()
 
+const auth = useAuthStore()
 const route = useRoute()
 watch(() => route.fullPath, () => {
   open.value = false
@@ -17,7 +18,7 @@ watch(() => route.fullPath, () => {
         {{ category.name }}
         <BaseIcon name="right" :size="16" />
       </NuxtLink>
-      <NuxtLink to="/giris" class="row">Giriş yap veya üye ol</NuxtLink>
+      <NuxtLink :to="auth.isLoggedIn ? '/hesabim' : '/giris'" class="row">{{ auth.isLoggedIn ? 'Hesabım' : 'Giriş yap veya üye ol' }}</NuxtLink>
       <NuxtLink to="/kampanyalar" class="row">Kampanyalar</NuxtLink>
       <NuxtLink to="/markalar" class="row">Markalar</NuxtLink>
     </nav>

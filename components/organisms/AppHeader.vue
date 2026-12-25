@@ -9,6 +9,7 @@ const catalog = useCatalogStore()
 const cart = useCartStore()
 const favorites = useFavoritesStore()
 const ui = useUiStore()
+const auth = useAuthStore()
 await callOnce('categories', () => catalog.loadCategories())
 
 const fetchCatalog = useCatalogFetch()
@@ -50,9 +51,10 @@ function search(text: string) {
         </BaseButton>
         <NuxtLink to="/" aria-label="Ana sayfa" class="logo"><BrandLogo /></NuxtLink>
         <SearchBar v-model="query" :suggestions="suggestions" class="search" @submit="search" />
-        <NuxtLink to="/giris" class="account">
+        <NuxtLink :to="auth.isLoggedIn ? '/hesabim' : '/giris'" class="account">
           <BaseIcon name="user" />
-          <span><strong>Üye olun</strong><br>ya da Giriş Yapın</span>
+          <span v-if="auth.isLoggedIn"><strong>Hesabım</strong><br>{{ auth.user?.firstName }}</span>
+          <span v-else><strong>Üye olun</strong><br>ya da Giriş Yapın</span>
         </NuxtLink>
         <div class="icons">
           <IconLink to="/kampanyalar" icon="megaphone" label="Kampanyalar" class="campaigns" />
