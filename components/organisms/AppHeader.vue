@@ -11,6 +11,8 @@ const favorites = useFavoritesStore()
 const ui = useUiStore()
 const auth = useAuthStore()
 await callOnce('categories', () => catalog.loadCategories())
+// Statik sayfa, API kapalıyken üretildiyse menü tarayıcıda tamamlanır.
+onMounted(() => catalog.loadCategories())
 
 const fetchCatalog = useCatalogFetch()
 const suggestions = shallowRef<SearchSuggestions | null>(null)
