@@ -9,8 +9,9 @@ Firdevs'in Web Programlama dönem projesi: Gratis e-ticaret sitesinin ön yüz k
 - Başlangıç: 2026-12-23
 - Teslim: 2026-12-25 Cuma
 - Teslim saati: 23:59
-- Şu an: Kod bitti (5 aşama). Rapor taslağı `docs/rapor.docx`, video ve savunma notları `notlar/` içinde (repoya girmez).
-- Sıradaki adım: Firdevs raporu ve öğrenci satırlarını tamamlar, videoyu çeker, hocaya depo erişimi verir, teslim eder.
+- Şu an: Kod bitti (5 aşama). Rapor tamam (`docs/rapor.docx`), video ve savunma notları `notlar/` içinde (repoya girmez).
+- Teslim: UBS'ye `Firdevs_Satici_240101107.zip`; içinde `kaynak.zip`, video ve GitHub adresini içeren txt. Hazırlık klasörü `teslim/` (repoya girmez). Sözlü savunma yok.
+- Sıradaki adım: Firdevs videoyu çeker, depoyu public yapar, teslim eder.
 
 ## Ödev bilgileri
 Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
@@ -39,6 +40,6 @@ Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
 
 ## Projeye özel kurallar
 - Gratis sitesine otomatik istek atılmaz, toplu indirme yapılmaz (belgedeki scraping yasağı sürüyor). Görselleri Firdevs elle ekler; eksik olanlarda yer tutucu kullanılır.
-- Site internette yayımlanmaz, git deposu özel (private) olur. Altbilgide "öğrenci projesidir" notu bulunur.
+- Site internette yayımlanmaz, git deposu hocanın isteğiyle herkese açıktır (public); rapor ve `.env` depoya konmaz. Altbilgide "öğrenci projesidir" notu bulunur.
 - Ödeme, kargo ve stok simülasyondur; yalnızca deneme verisi kullanılır, gerçek kart veya kişisel bilgi toplanmaz.
 - Gizli anahtarlar repoya ve sohbete konmaz.

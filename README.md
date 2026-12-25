@@ -3,7 +3,7 @@
 Web Programlama dönem projesi: gratis.com ön yüzünün eğitim amaçlı klonu. Gratis ile resmi bir bağı yoktur,
 gerçek satış yapılmaz ve yayımlanmaz.
 
-**Seçim gerekçesi:** _Öğrenci tarafından yazılacak._
+**Seçim gerekçesi:** Gratis.com benim günlük, sıkça kullandığım bir site; bununla beraber içindeki kategori, alt kategori ve ürün skalası çok geniş. Projeyi kendi hayatımda aşina olduğum bir sektörle birleştirmek istedim, bu yüzden de e-ticaret sitesi olarak Gratis'i seçtim.
 
 ## Kurulum
 Node.js 22 veya üstü gerekir. Mağaza sayfaları Firebase ayarı olmadan da açılır; üyelik, ödeme ve yorumlar için
