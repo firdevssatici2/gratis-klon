@@ -36,13 +36,14 @@
 
 .grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 24px;
   padding-block: 24px;
 }
 
 @media (min-width: 1024px) {
   .grid {
-    grid-template-columns: 1fr 360px;
+    grid-template-columns: minmax(0, 1fr) 360px;
   }
 }
 </style>
