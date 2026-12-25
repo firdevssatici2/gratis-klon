@@ -22,6 +22,10 @@ Nuxt 3, Vue 3 Composition API, TypeScript strict, Pinia, Express (yerel JSON), F
 - Fiyatlar kuruş cinsinden tam sayıdır; yalnızca gösterirken biçimlenir.
 - API yanıtları `ApiResponse<T>` biçimindedir. Katalog Express'ten, kullanıcı verisi Firestore'dan gelir.
 
+- Firebase yalnızca tarayıcıda çalışır (`*.client.ts`); bileşenler Firestore'a composable'lar üzerinden erişir.
+- Yeni koleksiyon veya alan eklenince `firestore.rules` da güncellenir.
+- `utils/` işlevlerine yerel değişkenlerle çakışmayan ad verilir (`validPhone`); çakışan ad otomatik içe aktarılmaz.
+
 ## Arayüz
 - Renk ve ölçüler `assets/css/main.css` değişkenlerinden gelir. Kırılımlar: 768px, 1024px.
 - Veri çeken her sayfada yükleme, hata ve boş durum bulunur.

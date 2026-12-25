@@ -13,19 +13,19 @@ Kaynak: gratis.com ana sayfasının menüleri ve ödev belgesinin 7. bölümü (
 | Marka | `markalar/[slug]` | SSR | default | Hazır |
 | Kampanyalar | `kampanyalar/index` | SSR | default | Hazır |
 | Kampanya detay | `kampanyalar/[slug]` | SSR | default | Hazır |
-| Sepet | `sepet` | CSR | default | |
-| Ödeme: adres, kargo, ödeme | `odeme/index` | CSR | checkout | |
-| Sipariş onayı | `odeme/onay/[id]` | CSR | checkout | |
-| Giriş | `giris` | SSR | auth | |
-| Kayıt | `kayit` | SSR | auth | |
-| Şifre sıfırlama | `sifre-sifirla` | SSR | auth | |
-| Profilim | `hesabim/index` | CSR | account | |
-| Siparişlerim | `hesabim/siparisler/index` | CSR | account | |
-| Sipariş detay | `hesabim/siparisler/[id]` | CSR | account | |
-| Adreslerim | `hesabim/adresler` | CSR | account | |
-| Favorilerim | `hesabim/favoriler` | CSR | account | |
-| Yorumlarım | `hesabim/yorumlar` | CSR | account | |
-| Gratis Kart | `hesabim/gratis-kart` | CSR | account | |
+| Sepet | `sepet` | CSR | default | Hazır |
+| Ödeme: adres, kargo, ödeme | `odeme/index` | CSR | checkout | Hazır |
+| Sipariş onayı | `odeme/onay/[id]` | CSR | default | Hazır |
+| Giriş | `giris` | SSR | auth | Hazır |
+| Kayıt | `kayit` | SSR | auth | Hazır |
+| Şifre sıfırlama | `sifre-sifirla` | SSR | auth | Hazır |
+| Profilim | `hesabim/index` | CSR | account | Hazır |
+| Siparişlerim | `hesabim/siparisler/index` | CSR | account | Hazır |
+| Sipariş detay | `hesabim/siparisler/[id]` | CSR | account | Hazır |
+| Adreslerim | `hesabim/adresler` | CSR | account | Hazır |
+| Favorilerim | `hesabim/favoriler` | CSR | account | Hazır |
+| Yorumlarım | `hesabim/yorumlar` | CSR | account | Hazır |
+| Gratis Kart | `hesabim/gratis-kart` | CSR | account | Hazır |
 | Hakkımızda | `hakkimizda` | SSG | default | |
 | İletişim | `iletisim` | SSG | default | |
 | Yardım ve destek (SSS) | `yardim-ve-destek/index` | SSG | default | |
@@ -45,7 +45,7 @@ Kaynak: gratis.com ana sayfasının menüleri ve ödev belgesinin 7. bölümü (
 
 ## Pencereler
 Mini sepet, mobil menü, mobil filtre paneli, adres ekle/düzenle, giriş modalı, hızlı önizleme, bildirim (toast).
-Hazır olanlar: mini sepet, mobil menü, mobil filtre, hızlı önizleme, bildirim.
+Hepsi hazır.
 
 ## Kapsam dışı
 Kariyer, sosyal medya, uygulama mağazaları ve resmi kurum bağlantıları gratis.com dışına gider.

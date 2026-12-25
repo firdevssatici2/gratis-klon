@@ -8,8 +8,8 @@ Firdevs'in Web Programlama dönem projesi: Gratis e-ticaret sitesinin ön yüz k
 ## Durum
 - Başlangıç: 2026-12-23
 - Teslim: 2026-12-25 Cuma
-- Şu an: 3. aşama bitti (8 mağaza sayfası, 4 store, mini sepet, hızlı önizleme).
-- Sıradaki adım: 4. aşama (Firebase, üyelik, sepet sayfası, ödeme, hesap, yorumlar)
+- Şu an: 4. aşama bitti (Firebase, üyelik, sepet, ödeme, hesap, yorumlar).
+- Sıradaki adım: 5. aşama (statik bilgi sayfaları, son kontroller, rapor, video, savunma)
 
 ## Ödev bilgileri
 Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
@@ -33,6 +33,8 @@ Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`
 - 2026-12-23: Firdevs, hocanın belgedeki görsel/telif kısıtını sonradan kaldırdığını bildirdi; Gratis görselleri kullanılabilir.
 - 2026-12-23: Commit ve push'u Firdevs yapar; Claude yalnızca zamanını, dosyaları ve mesajı söyler.
 - 2026-12-24: GitHub deposu firdevssatici2/gratis-klon; bilgisayarda FirdevsSatici hesabı da kayıtlı, bu yüzden remote adresinde kullanıcı adı yazılı.
+
+- 2026-12-25: Firebase projesi `gratis-klon` (Spark). Kurallar `firestore.rules` dosyasında; değişince Firdevs konsoldan yayımlar. Test hesabını Firdevs açtı, şifresi yalnızca Firdevs'te.
 
 ## Projeye özel kurallar
 - Gratis sitesine otomatik istek atılmaz, toplu indirme yapılmaz (belgedeki scraping yasağı sürüyor). Görselleri Firdevs elle ekler; eksik olanlarda yer tutucu kullanılır.

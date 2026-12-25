@@ -31,3 +31,18 @@ Araç: Claude Code (Claude Opus 5.6)
 - **İstem:** Aynı aşamada ürün sayfasını ve alışveriş pencerelerini ekle.
 - **Çıktı:** Ürün detay sayfası, hızlı önizleme, mini sepet, bildirimler; catalog, cart, favorites ve ui store'ları.
 - **Değerlendirme / düzeltme:** Tarayıcı denemesinde iki hata çıktı. Kayıtlı sepet hidrasyon bitmeden okunduğu için konsol uyarı veriyordu; okuma `onNuxtReady` sonrasına alındı. Ürün sayfası telefonda 65 piksel taşıyordu; ızgara sütunu `minmax(0, 1fr)` yapıldı. Öğrenci incelemesi: _doldurulacak_
+
+## 7. Üyelik ve Firestore (25.12.2026)
+- **İstem:** Firebase projesi açıldı; 4. aşamaya başla.
+- **Çıktı:** Giriş, kayıt, şifre sıfırlama; auth store'u; üç middleware; altı koleksiyon ve güvenlik kuralları; misafir sepetinin hesapla birleşmesi.
+- **Değerlendirme / düzeltme:** Öğrenci kayıttan sonra "eşitlenemedi" uyarısını bildirdi: kurallar yanlış Firebase projesinde yayımlanmıştı. İnceleme sırasında, ad kaydedilemediğinde uyarı çıkmadığı da görüldü ve düzeltildi. Ajan ayarları sınarken `.env` dosyasını okudu; bu, kurallara aykırıydı ve bir daha yapılmayacak. Öğrenci incelemesi: _doldurulacak_
+
+## 8. Sepet ve ödeme akışı (25.12.2026)
+- **İstem:** Aynı aşamada sepet, üç adımlı ödeme ve sipariş onayı.
+- **Çıktı:** Sepet, ödeme ve onay sayfaları; dört doğrulamalı form (giriş, kayıt, adres, ödeme).
+- **Değerlendirme / düzeltme:** Adres penceresi açılmıyordu. `phone` doğrulama kuralı, aynı dosyadaki `phone` değişkeniyle çakıştığı için Nuxt onu içe aktarmamıştı; tip denetimi de bunu yakalamadı. Kurallar `validPhone` gibi adlar aldı. Gerçek kart girilmesin diye yalnızca deneme kartı kabul ediliyor. Öğrenci incelemesi: _doldurulacak_
+
+## 9. Hesap sayfaları ve yorumlar (25.12.2026)
+- **İstem:** Profil, siparişler, adresler, favoriler, yorumlar ve Gratis Kart sayfaları.
+- **Çıktı:** Yedi iç içe hesap sayfası, ürün yorumları, `/products` ucuna `ids` süzgeci.
+- **Değerlendirme / düzeltme:** Güvenlik kuralları tarayıcıdan sınandı: misafir özel verileri okuyamıyor, sahte sipariş ve yorum yazamıyor. Öğrenci incelemesi: _doldurulacak_
