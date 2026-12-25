@@ -12,6 +12,7 @@ watch(() => route.fullPath, () => ui.closeOverlays())
     </NuxtLayout>
     <MiniCart />
     <QuickPreview />
+    <LoginModal />
     <ToastStack />
   </div>
 </template>
