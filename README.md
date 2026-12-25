@@ -48,9 +48,31 @@ Misafir sepeti ve favorileri tarayıcıda saklanır, girişte hesapla birleşir.
 | `stores/` | Pinia: auth, catalog, cart, favorites, ui |
 | `middleware/` | auth, guest, cart-not-empty |
 | `plugins/` | Firebase bağlantısı, oturum ve sepet eşitleme |
+| `tests/` | Birim testleri |
 | `scripts/` | Örnek katalog betiği (`docs/gorseller.md`) |
 
-Sayfalar ve render modları: [docs/sayfa-envanteri.md](docs/sayfa-envanteri.md)
+## Sayfalar ve render modları
+| Mod | Sayfalar | Neden |
+|---|---|---|
+| **SSR** (11) | Ana sayfa, kategori, arama, ürün detay, markalar, marka, kampanyalar, kampanya detay, giriş, kayıt, şifre sıfırlama | Herkese açıktır; ürün ve fiyat değişebilir. HTML dolu geldiği için ilk görünüm hızlıdır ve arama motorları okuyabilir. |
+| **SSG** (15) | Hakkımızda, iletişim, yardım ve destek, yardım konusu, gizlilik ve çerez, kullanım koşulları, iade ve değişim, KVKK, Gratis Kart sözleşmesi, yorum esasları, sadakat programı, mağazalarımız, katalog, kurumsal satış, site haritası | İçerik nadiren değişir. HTML bir kez, derleme sırasında üretilir. |
+| **CSR** (10) | Sepet, ödeme, sipariş onayı, profilim, siparişlerim, sipariş detay, adreslerim, favorilerim, yorumlarım, Gratis Kart | Kişiye özeldir; oturum bilgisi yalnızca tarayıcıda vardır ve arama motorlarında çıkması gerekmez. |
+
+Ayrıca 404 ve genel hata sayfası (`error.vue`) bulunur. Ayarlar `nuxt.config.ts` içindeki `routeRules` bölümündedir.
+Dosya ve layout ayrıntıları: [docs/sayfa-envanteri.md](docs/sayfa-envanteri.md)
+
+## Kontroller
+```bash
+npm test            # Vitest: sepet, form kuralları, katalog API
+npm run typecheck
+npm run build
+npm run generate    # API açıkken çalıştırılır
+```
 
 ## Bilinen eksikler
-Bilgi sayfaları (hakkımızda, yardım, gizlilik vb.) henüz yok; bu sayfalara giden bağlantılar 404 verir.
+- Ödeme, kargo ve stok simülasyondur; sipariş verilince stok azalmaz.
+- Sipariş tutarı tarayıcıda hesaplanır. Gerçek bir mağazada fiyat sunucuda yeniden doğrulanmalıdır.
+- Gratis Kart fiyatı gösterilir ama sepete uygulanmaz; puanlar harcanamaz.
+- Yorumlar, ürün kartındaki örnek puanı değiştirmez.
+- İletişim ve kurumsal satış formları mesaj göndermez.
+- Ürün açıklaması, stok ve puan örnek veridir; mağaza adresleri uydurmadır.

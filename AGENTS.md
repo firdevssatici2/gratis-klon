@@ -21,7 +21,6 @@ Nuxt 3, Vue 3 Composition API, TypeScript strict, Pinia, Express (yerel JSON), F
 - Bileşenler `<script setup lang="ts">` ile yazılır. Ortak tipler `types/` içindedir.
 - Fiyatlar kuruş cinsinden tam sayıdır; yalnızca gösterirken biçimlenir.
 - API yanıtları `ApiResponse<T>` biçimindedir. Katalog Express'ten, kullanıcı verisi Firestore'dan gelir.
-
 - Firebase yalnızca tarayıcıda çalışır (`*.client.ts`); bileşenler Firestore'a composable'lar üzerinden erişir.
 - Yeni koleksiyon veya alan eklenince `firestore.rules` da güncellenir.
 - `utils/` işlevlerine yerel değişkenlerle çakışmayan ad verilir (`validPhone`); çakışan ad otomatik içe aktarılmaz.
@@ -38,4 +37,4 @@ Nuxt 3, Vue 3 Composition API, TypeScript strict, Pinia, Express (yerel JSON), F
 - Çalıştırılıp denenmemiş kodu commit'e önermek. Commit'leri öğrenci atar.
 
 ## Kontrol
-`npm run typecheck`, `npm run build`; API açıkken `npm run generate`.
+`npm test`, `npm run typecheck`, `npm run build`; API açıkken `npm run generate`.

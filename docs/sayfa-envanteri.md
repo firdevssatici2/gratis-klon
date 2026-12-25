@@ -26,21 +26,21 @@ Kaynak: gratis.com ana sayfasının menüleri ve ödev belgesinin 7. bölümü (
 | Favorilerim | `hesabim/favoriler` | CSR | account | Hazır |
 | Yorumlarım | `hesabim/yorumlar` | CSR | account | Hazır |
 | Gratis Kart | `hesabim/gratis-kart` | CSR | account | Hazır |
-| Hakkımızda | `hakkimizda` | SSG | default | |
-| İletişim | `iletisim` | SSG | default | |
-| Yardım ve destek (SSS) | `yardim-ve-destek/index` | SSG | default | |
-| Yardım konusu | `yardim-ve-destek/[slug]` | SSG | default | |
-| Gizlilik ve çerez | `gizlilik-ve-cerez` | SSG | default | |
-| Kullanım koşulları | `kullanim-kosullari` | SSG | default | |
-| İade ve değişim | `iade-ve-degisim` | SSG | default | |
-| KVKK aydınlatma | `kvkk` | SSG | default | |
-| Gratis Kart sözleşmesi | `gratis-kart-sozlesmesi` | SSG | default | |
-| Yorum yayınlama esasları | `yorum-esaslari` | SSG | default | |
-| Sadakat programı | `sadakat-programi` | SSG | default | |
-| Mağazalarımız | `magazalarimiz` | SSG | default | |
-| Ürün kataloğu | `katalog` | SSG | default | |
-| Kurumsal satış | `kurumsal-satis` | SSG | default | |
-| Site haritası | `site-haritasi` | SSG | default | |
+| Hakkımızda | `hakkimizda` | SSG | default | Hazır |
+| İletişim | `iletisim` | SSG | default | Hazır |
+| Yardım ve destek (SSS) | `yardim-ve-destek/index` | SSG | default | Hazır |
+| Yardım konusu | `yardim-ve-destek/[slug]` | SSG | default | Hazır |
+| Gizlilik ve çerez | `gizlilik-ve-cerez` | SSG | default | Hazır |
+| Kullanım koşulları | `kullanim-kosullari` | SSG | default | Hazır |
+| İade ve değişim | `iade-ve-degisim` | SSG | default | Hazır |
+| KVKK aydınlatma | `kvkk` | SSG | default | Hazır |
+| Gratis Kart sözleşmesi | `gratis-kart-sozlesmesi` | SSG | default | Hazır |
+| Yorum yayınlama esasları | `yorum-esaslari` | SSG | default | Hazır |
+| Sadakat programı | `sadakat-programi` | SSG | default | Hazır |
+| Mağazalarımız | `magazalarimiz` | SSG | default | Hazır |
+| Ürün kataloğu | `katalog` | SSG | default | Hazır |
+| Kurumsal satış | `kurumsal-satis` | SSG | default | Hazır |
+| Site haritası | `site-haritasi` | SSG | default | Hazır |
 | 404 ve genel hata | `error.vue` | - | default | Hazır |
 
 ## Pencereler
@@ -49,6 +49,3 @@ Hepsi hazır.
 
 ## Kapsam dışı
 Kariyer, sosyal medya, uygulama mağazaları ve resmi kurum bağlantıları gratis.com dışına gider.
-
-## Öncelik
-Alışveriş, satın alma, kimlik ve hesap sayfaları önce yapılır. Bilgi sayfaları ortak bir bileşenle en sonda eklenir.

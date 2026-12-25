@@ -8,8 +8,9 @@ Firdevs'in Web Programlama dönem projesi: Gratis e-ticaret sitesinin ön yüz k
 ## Durum
 - Başlangıç: 2026-12-23
 - Teslim: 2026-12-25 Cuma
-- Şu an: 4. aşama bitti (Firebase, üyelik, sepet, ödeme, hesap, yorumlar).
-- Sıradaki adım: 5. aşama (statik bilgi sayfaları, son kontroller, rapor, video, savunma)
+- Teslim saati: 23:59
+- Şu an: Kod bitti (5 aşama). Rapor taslağı `docs/rapor.docx`, video ve savunma notları `notlar/` içinde (repoya girmez).
+- Sıradaki adım: Firdevs raporu ve öğrenci satırlarını tamamlar, videoyu çeker, hocaya depo erişimi verir, teslim eder.
 
 ## Ödev bilgileri
 Kaynak ve tam ayrıntı: `dokumanlar/proje_gereksinimleri.pdf`

@@ -46,3 +46,13 @@ Araç: Claude Code (Claude Opus 5.6)
 - **İstem:** Profil, siparişler, adresler, favoriler, yorumlar ve Gratis Kart sayfaları.
 - **Çıktı:** Yedi iç içe hesap sayfası, ürün yorumları, `/products` ucuna `ids` süzgeci.
 - **Değerlendirme / düzeltme:** Güvenlik kuralları tarayıcıdan sınandı: misafir özel verileri okuyamıyor, sahte sipariş ve yorum yazamıyor. Öğrenci incelemesi: _doldurulacak_
+
+## 10. Bilgi sayfaları (25.12.2026)
+- **İstem:** 5. aşamaya başla; kalan bilgi sayfalarını tamamla.
+- **Çıktı:** 15 SSG sayfası, ortak `InfoPage` bileşeni, deneme iletişim formu, tek kaynaktan gelen alt bilgi ve site haritası bağlantıları.
+- **Değerlendirme / düzeltme:** Metinler Gratis'ten kopyalanmadı; projenin gerçek davranışını anlatır. Statik sayfa API kapalıyken üretilirse menünün boş kalacağı görüldü; menü bu durumda tarayıcıda yeniden yükleniyor. Öğrenci incelemesi: _doldurulacak_
+
+## 11. Testler ve teslim hazırlığı (25.12.2026)
+- **İstem:** Birim testleri, temiz kurulum denemesi, rapor taslağı, video akışı ve savunma çalışma notları.
+- **Çıktı:** 11 Vitest testi, README, rapor taslağı ve çalışma notları.
+- **Değerlendirme / düzeltme:** Proje boş bir klasörde `npm ci`, test, `build` ve `generate` ile sıfırdan denendi. Rapor taslağını ajan yazdı. Öğrenci incelemesi: _doldurulacak_
