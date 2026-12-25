@@ -9,6 +9,8 @@ export default defineNuxtConfig({
   modules: ['@pinia/nuxt'],
   css: ['@fontsource-variable/figtree', '~/assets/css/main.css'],
 
+  spaLoadingTemplate: 'assets/spa-loading.html',
+
   // Klasör adı bileşen adına eklenmez: components/atoms/BrandLogo.vue -> <BrandLogo>
   components: [{ path: '~/components', pathPrefix: false }],
 
@@ -51,9 +53,14 @@ export default defineNuxtConfig({
     '/arama': { ssr: true },
     '/markalar/**': { ssr: true },
     '/kampanyalar/**': { ssr: true },
+    '/giris': { ssr: true },
+    '/kayit': { ssr: true },
+    '/sifre-sifirla': { ssr: true },
     // CSR: kullanıcıya özel sayfalar
     '/sepet': { ssr: false },
+    '/odeme': { ssr: false },
     '/odeme/**': { ssr: false },
+    '/hesabim': { ssr: false },
     '/hesabim/**': { ssr: false },
   },
 })
