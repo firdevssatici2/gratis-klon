@@ -12,6 +12,9 @@ const TOAST_DURATION = 4000
 export const useUiStore = defineStore('ui', () => {
   const miniCartOpen = ref(false)
   const previewProduct = shallowRef<Product | null>(null)
+  const loginOpen = ref(false)
+  /** Giriş penceresinden sonra gidilecek adres; boşsa sayfada kalınır. */
+  const loginTarget = ref('')
   const toasts = ref<Toast[]>([])
   let nextId = 1
 
@@ -25,10 +28,17 @@ export const useUiStore = defineStore('ui', () => {
     setTimeout(() => dismissToast(id), TOAST_DURATION)
   }
 
+  function openLogin(target = ''): void {
+    closeOverlays()
+    loginTarget.value = target
+    loginOpen.value = true
+  }
+
   function closeOverlays(): void {
+    loginOpen.value = false
     miniCartOpen.value = false
     previewProduct.value = null
   }
 
-  return { miniCartOpen, previewProduct, toasts, showToast, dismissToast, closeOverlays }
+  return { miniCartOpen, previewProduct, loginOpen, loginTarget, toasts, openLogin, showToast, dismissToast, closeOverlays }
 })

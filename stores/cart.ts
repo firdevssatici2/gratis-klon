@@ -2,10 +2,10 @@ import { defineStore } from 'pinia'
 import type { CartLine, Product, ProductVariant } from '~/types'
 
 export const MAX_PER_LINE = 10
-const FREE_SHIPPING_LIMIT = 50000
+export const FREE_SHIPPING_LIMIT = 50000
 const SHIPPING_FEE = 5990
 
-const lineKey = (line: Pick<CartLine, 'productId' | 'variantId'>) => `${line.productId}:${line.variantId ?? ''}`
+export const lineKey = (line: Pick<CartLine, 'productId' | 'variantId'>) => `${line.productId}:${line.variantId ?? ''}`
 
 export const useCartStore = defineStore('cart', () => {
   const lines = ref<CartLine[]>([])
@@ -42,6 +42,16 @@ export const useCartStore = defineStore('cart', () => {
     return after - before
   }
 
+  /** Misafirken eklenenleri hesaptaki sepetle birleştirir; aynı üründe büyük adet geçerlidir. */
+  function mergeWith(saved: CartLine[]): void {
+    const merged = new Map(saved.map(line => [lineKey(line), line]))
+    for (const line of lines.value) {
+      const existing = merged.get(lineKey(line))
+      merged.set(lineKey(line), { ...line, quantity: Math.max(line.quantity, existing?.quantity ?? 0) })
+    }
+    lines.value = [...merged.values()]
+  }
+
   function setQuantity(target: CartLine, quantity: number): void {
     const line = lines.value.find(item => lineKey(item) === lineKey(target))
     if (line) line.quantity = Math.max(1, Math.min(quantity, limitOf(line)))
@@ -55,5 +65,5 @@ export const useCartStore = defineStore('cart', () => {
     lines.value = []
   }
 
-  return { lines, count, subtotal, shippingFee, total, limitOf, add, setQuantity, remove, clear }
+  return { lines, count, subtotal, shippingFee, total, limitOf, add, mergeWith, setQuantity, remove, clear }
 })
